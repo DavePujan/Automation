@@ -1,0 +1,66 @@
+# --- Secrets & OAuth / API State ---
+.env
+.env.*
+client_secrets*.json
+credentials*.json
+token*.json
+*published_state.json
+
+# --- Python & Virtual Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+indic_tts/.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# --- Node / JS Dependencies & Caches ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# --- Local AI / TTS Model Weights (huge binary files) ---
+indic_tts/model/
+indic_tts/desc_tokenizer/
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# --- Temp, Logs, Scratch & Voice Tests ---
+*.log
+*.tmp
+*.bak
+_mix_tmp/
+*_tmp/
+*_check.mp3
+*_qa_sheet.png
+*_timer_transition_strip.png
+.playwright-mcp/
+assets/voice_tests/
+assets/memes/inbox/
+indic_tts/elevenlabs_samples/
+indic_tts/*_sample.mp3
+
+# --- Generated Heavy Media & Scratch Files Inside jobs/ ---
+jobs/*/media/
+jobs/*/raw_page.html
+jobs/*/output/blogger_post_with_images.html
+jobs/*/output/*.mp4
+jobs/*/output/*.mov
+jobs/*/output/*.webm
+jobs/*/output/*.wav
+
+# --- OS & Editor Metadata ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/

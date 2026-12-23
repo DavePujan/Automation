@@ -1,0 +1,12 @@
+sfx_whoosh.mp3: "Swosh swoosh whoosh air sound, free, high quality" by qubodup is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+sfx_whoosh_swipe.mp3: "Swipe Whoosh" by qubodup is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+sfx_vine_boom.mp3: "BOOM - 1.wav" by zgump is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+sfx_boom_impact.mp3: "BOOM IMPACT 2" by XHALE303 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+sfx_stamp.mp3: "thud bassy slam.aiff" by kyles is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+sfx_thud_med.mp3: "Medium Thud 1" by sgrowe is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+sfx_cash_ding.mp3: "cash register chching" by disman is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+sfx_pop.mp3: "Pop 2" by greenvwbeetle is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+sfx_bubble_pop.mp3: "The Best Bubble Pop Sound For Game and UI" by el_boss is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+sfx_click.mp3: "UI Button Click" by benzix2 is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+sfx_typewriter.mp3: "typewriter.wav" by BMacZero is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.
+sfx_alert_beep.mp3: "Robot Beep" by andersmmg is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/.

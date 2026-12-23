@@ -1,0 +1,402 @@
+{
+  "slug": "2026-12-tet-1-2027-notification-syllabus-exam-date",
+  "title": "Gujarat TET-I 2027 Notification, Syllabus, Exam Date & Guidelines",
+  "status": "ACTIVE",
+  "last_date": "2026-12-25",
+  "official_urls": {
+    "apply": "https://ojas.gujarat.gov.in",
+    "board": "https://gujarat-education.gov.in/seb/"
+  },
+  "missing_disclosures": [
+    "Passing TET-I 2027 grants eligibility for Primary Teacher / Vidhyasahayak (Std 1 to 5); exact district-wise vacancy counts are released separately at recruitment time."
+  ],
+  "parts": [
+    {
+      "part_number": 1,
+      "title": "Gujarat TET-1 2027 Part 1: 12th + D.El.Ed Out, 25 Dec Last Date",
+      "thumbnail_badge": "PART 1 | TET-I 2027",
+      "thumbnail_headline": "GUJARAT TET-1 2027 OUT!",
+      "thumbnail_subline": "12TH+D.EL.ED | NO NEGATIVE | 25 DEC",
+      "part_title": "Gujarat TET-I 2027 Part 1: Notification, Primary Teacher & Dates",
+      "chapter_title": "Chapter 1: TET-I 2027 Overview, Final-Year Win & 25 Dec Deadline",
+      "beats": [
+        {
+          "beat_id": "p1_b01",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "PART 1 | TET-1 2027",
+          "visual_type": "terminal_card",
+          "transition": "zoom_punch",
+          "tts_text": "Part 1! 12th pass aur D.El.Ed ke liye Gujarat TET 1 2027 out, 25 December last date!",
+          "caption_text": "PART 1! 12TH PASS AUR D.EL.ED KE LIYE GUJARAT TET 1 2027 OUT, 25 DECEMBER LAST DATE!",
+          "visual_spec": {
+            "eyebrow": "> PART 1 | SEB GANDHINAGAR",
+            "headline": "GUJARAT TET-1 2027 OUT!",
+            "subline": "STD 1 TO 5 TEACHER | 25 DEC LAST",
+            "accent": "#FFE600"
+          },
+          "mascot_mood": "shocked",
+          "sfx": "vine_boom"
+        },
+        {
+          "beat_id": "p1_b02",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "OFFICIAL PDF",
+          "visual_type": "url_asset",
+          "transition": "slide_left",
+          "tts_text": "Rajya Pariksha Board ne Primary Teacher aur Vidhyasahayak ke liye notification jaari kiya!",
+          "caption_text": "RAJYA PARIKSHA BOARD NE PRIMARY TEACHER AUR VIDHYASAHAYAK KE LIYE NOTIFICATION JAARI KIYA!",
+          "visual_spec": {
+            "asset_path": "jobs/2026-12-tet-1-2027-notification-syllabus-exam-date/url_assets/images/tet1_official_p1.png",
+            "caption": "OFFICIAL SEB GANDHINAGAR NOTICE (ED/0250/12/2026)"
+          },
+          "mascot_mood": "none",
+          "sfx": "whoosh"
+        },
+        {
+          "beat_id": "p1_b03",
+          "duration_hint_sec": 4.6,
+          "hud_tag": "FINAL YEAR OK!",
+          "visual_type": "meme_cut",
+          "transition": "flash_cut",
+          "tts_text": "Good news! Is baar D.El.Ed final year wale students bhi apply kar sakte hain!",
+          "caption_text": "GOOD NEWS! IS BAAR D.EL.ED FINAL YEAR WALE STUDENTS BHI APPLY KAR SAKTE HAIN!",
+          "visual_spec": {
+            "emotion": "celebrating",
+            "meme_context": "good news final year deled allowed celebration happy",
+            "meme_query": "jethalal happy dance celebration",
+            "headline": "D.EL.ED FINAL YEAR ELIGIBLE!",
+            "meme_path": "assets/memes/jethalal_happy_dance.gif",
+            "meme_id": "jethalal_happy_dance",
+            "context_match_reason": "emotion:celebrating(+4), tag:happy(+2.5), kw:jethalal(+2), kw:happy(+2), kw:dance(+2), phrase:good news(+3.5)"
+          },
+          "mascot_mood": "none",
+          "sfx": "cash_ding"
+        },
+        {
+          "beat_id": "p1_b04",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "NO NEGATIVE",
+          "visual_type": "red_stamp",
+          "transition": "zoom_punch",
+          "tts_text": "150 marks ke paper mein koi negative marking bilkul nahi hogi!",
+          "caption_text": "150 MARKS KE PAPER MEIN KOI NEGATIVE MARKING BILKUL NAHI HOGI!",
+          "visual_spec": {
+            "stamp_text": "ZERO NEGATIVE MARKING!",
+            "subline": "150 MCQS | 120 MINUTES",
+            "accent": "#FF2E3B"
+          },
+          "mascot_mood": "celebrating",
+          "sfx": "stamp"
+        },
+        {
+          "beat_id": "p1_b05",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "IMPORTANT DATES",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "Form 15 December se 25 December tak OJAS par bharna hai!",
+          "caption_text": "FORM 15 DECEMBER SE 25 DECEMBER TAK OJAS PAR BHARNA HAI!",
+          "visual_spec": {
+            "eyebrow": "> ONLINE OJAS SCHEDULE",
+            "headline": "15 DEC TO 25 DEC 2026",
+            "subline": "FEE PAYMENT WINDOW: UP TO 25-26 DEC",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "alert",
+          "sfx": "alert_beep"
+        },
+        {
+          "beat_id": "p1_b06",
+          "duration_hint_sec": 4.0,
+          "hud_tag": "EXAM DATE",
+          "visual_type": "terminal_card",
+          "transition": "wipe_reveal",
+          "tts_text": "Tentative exam date 14 February 2027 rakhi gayi hai!",
+          "caption_text": "TENTATIVE EXAM DATE 14 FEBRUARY 2027 RAKHI GAYI HAI!",
+          "visual_spec": {
+            "eyebrow": "> EXAM SCHEDULE",
+            "headline": "14 FEBRUARY 2027",
+            "subline": "SINGLE 150-MARK OMR PAPER",
+            "accent": "#22A7F0"
+          },
+          "mascot_mood": "studying",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p1_b07",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "NEXT: PART 2",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "Part 2 mein qualification, fees aur OJAS form rules dekho!",
+          "caption_text": "PART 2 MEIN QUALIFICATION, FEES AUR OJAS FORM RULES DEKHO!",
+          "visual_spec": {
+            "eyebrow": "> NEXT REEL: PART 2",
+            "headline": "WATCH PART 2 NOW",
+            "subline": "PTC / D.EL.ED | RS 250-350 | OJAS",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "celebrating",
+          "sfx": "cash_ding"
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "title": "Gujarat TET-1 2027 Part 2: D.El.Ed Eligibility, Fees & OJAS",
+      "thumbnail_badge": "PART 2 | ELIGIBILITY",
+      "thumbnail_headline": "TET-1: D.EL.ED FINAL YEAR OK!",
+      "thumbnail_subline": "PART 2 | RS 250-350 FEE | 25 DEC",
+      "part_title": "Gujarat TET-I 2027 Part 2: Qualification, Fees & OJAS Steps",
+      "chapter_title": "Chapter 2: PTC/D.El.Ed/B.El.Ed Rules, Fees & OJAS Submission",
+      "beats": [
+        {
+          "beat_id": "p2_b01",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "PART 2 | RECAP",
+          "visual_type": "terminal_card",
+          "transition": "zoom_punch",
+          "tts_text": "Part 2! Part 1 mein TET 1 2027 exam dates dekhi, ab D.El.Ed aur fees samjho!",
+          "caption_text": "PART 2! PART 1 MEIN TET 1 2027 EXAM DATES DEKHI, AB D.EL.ED AUR FEES SAMJHO!",
+          "visual_spec": {
+            "eyebrow": "> PART 2 (PREV: 25 DEC & 14 FEB)",
+            "headline": "D.EL.ED + FEES + OJAS",
+            "subline": "STD 1 TO 5 PRIMARY TEACHER ELIGIBILITY",
+            "accent": "#FFE600"
+          },
+          "mascot_mood": "shocked",
+          "sfx": "vine_boom"
+        },
+        {
+          "beat_id": "p2_b02",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "QUALIFICATION",
+          "visual_type": "url_asset",
+          "transition": "slide_left",
+          "tts_text": "12th pass ke saath 2 saal PTC, D.El.Ed, B.El.Ed ya Special Education diploma chahiye!",
+          "caption_text": "12TH PASS KE SAATH 2 SAAL PTC, D.EL.ED, B.EL.ED YA SPECIAL EDUCATION DIPLOMA CHAHIYE!",
+          "visual_spec": {
+            "asset_path": "jobs/2026-12-tet-1-2027-notification-syllabus-exam-date/url_assets/images/tet1_official_p2.png",
+            "caption": "HSC + PTC / D.EL.ED / B.EL.ED / SPECIAL ED"
+          },
+          "mascot_mood": "none",
+          "sfx": "whoosh"
+        },
+        {
+          "beat_id": "p2_b03",
+          "duration_hint_sec": 4.6,
+          "hud_tag": "APPEARING RULE",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "D.El.Ed final year wale apply kar sakte hain, par bharti se pehle result chahiye!",
+          "caption_text": "D.EL.ED FINAL YEAR WALE APPLY KAR SAKTE HAIN, PAR BHARTI SE PEHLE RESULT CHAHIYE!",
+          "visual_spec": {
+            "eyebrow": "> FINAL YEAR CONDITION",
+            "headline": "RESULT BEFORE BHARTI!",
+            "subline": "APPEARING ALLOWED FOR EXAM ONLY",
+            "accent": "#22A7F0"
+          },
+          "mascot_mood": "studying",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p2_b04",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "EXAM FEES",
+          "visual_type": "terminal_card",
+          "transition": "wipe_reveal",
+          "tts_text": "General category ko 350 rupaye, SC, ST, SEBC, PH, EWS ko 250 rupaye fee!",
+          "caption_text": "GENERAL CATEGORY KO 350 RUPAYE, SC, ST, SEBC, PH, EWS KO 250 RUPAYE FEE!",
+          "visual_spec": {
+            "eyebrow": "> NON-REFUNDABLE FEE",
+            "headline": "RS 350 VS RS 250",
+            "subline": "+ BANK SERVICE CHARGES",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "thinking",
+          "sfx": "typewriter"
+        },
+        {
+          "beat_id": "p2_b05",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "OJAS STEPS",
+          "visual_type": "terminal_card",
+          "transition": "slide_left",
+          "tts_text": "OJAS par OTR karke form confirm karo aur e-receipt print zaroor nikaalna!",
+          "caption_text": "OJAS PAR OTR KARKE FORM CONFIRM KARO AUR E-RECEIPT PRINT ZAROOR NIKAALNA!",
+          "visual_spec": {
+            "eyebrow": "> OJAS.GUJARAT.GOV.IN",
+            "headline": "CONFIRM + E-RECEIPT",
+            "subline": "PAY VIA NET BANKING / CARD",
+            "accent": "#FFE600"
+          },
+          "mascot_mood": "alert",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p2_b06",
+          "duration_hint_sec": 4.2,
+          "hud_tag": "NO REFUND",
+          "visual_type": "red_stamp",
+          "transition": "zoom_punch",
+          "tts_text": "Dhyaan rahe, ek baar bhari gayi fee kisi haal mein refund nahi hogi!",
+          "caption_text": "DHYAAN RAHE, EK BAAR BHARI GAYI FEE KISI HAAL MEIN REFUND NAHI HOGI!",
+          "visual_spec": {
+            "stamp_text": "FEE NON-REFUNDABLE!",
+            "subline": "CHECK DETAILS BEFORE PAYMENT",
+            "accent": "#FF2E3B"
+          },
+          "mascot_mood": "alert",
+          "sfx": "stamp"
+        },
+        {
+          "beat_id": "p2_b07",
+          "duration_hint_sec": 4.6,
+          "hud_tag": "NEXT: PART 3",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "Part 3 mein 150 marks syllabus, 5 sections aur passing cutoff dekho!",
+          "caption_text": "PART 3 MEIN 150 MARKS SYLLABUS, 5 SECTIONS AUR PASSING CUTOFF DEKHO!",
+          "visual_spec": {
+            "eyebrow": "> NEXT REEL: PART 3",
+            "headline": "WATCH PART 3 NOW",
+            "subline": "5 SECTIONS | 90/82 PASS | 14 FEB",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "celebrating",
+          "sfx": "cash_ding"
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "title": "Gujarat TET-1 2027 Part 3: 150 Marks Syllabus & Passing Cutoff",
+      "thumbnail_badge": "PART 3 | SYLLABUS",
+      "thumbnail_headline": "TET-1: 150 MARKS ZERO NEGATIVE!",
+      "thumbnail_subline": "PART 3 | 90/82 PASS | 14 FEB EXAM",
+      "part_title": "Gujarat TET-I 2027 Part 3: 150-Mark Syllabus, Zero Negative & Passing Marks",
+      "chapter_title": "Chapter 3: 5-Section Syllabus, 90/82 Passing Cutoff & Prep",
+      "beats": [
+        {
+          "beat_id": "p3_b01",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "PART 3 | RECAP",
+          "visual_type": "terminal_card",
+          "transition": "zoom_punch",
+          "tts_text": "Part 3! Part 2 mein D.El.Ed fees dekhi, ab 150 marks syllabus aur cutoff dekho!",
+          "caption_text": "PART 3! PART 2 MEIN D.EL.ED FEES DEKHI, AB 150 MARKS SYLLABUS AUR CUTOFF DEKHO!",
+          "visual_spec": {
+            "eyebrow": "> PART 3 (PREV: D.EL.ED & FEES)",
+            "headline": "150 MARKS SYLLABUS",
+            "subline": "120 MIN | ZERO NEGATIVE MARKING",
+            "accent": "#FFE600"
+          },
+          "mascot_mood": "shocked",
+          "sfx": "vine_boom"
+        },
+        {
+          "beat_id": "p3_b02",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "PAPER PATTERN",
+          "visual_type": "url_asset",
+          "transition": "slide_left",
+          "tts_text": "Single paper mein 150 compulsory MCQs, 150 marks aur 120 minute milenge!",
+          "caption_text": "SINGLE PAPER MEIN 150 COMPULSORY MCQS, 150 MARKS AUR 120 MINUTE MILENGE!",
+          "visual_spec": {
+            "asset_path": "jobs/2026-12-tet-1-2027-notification-syllabus-exam-date/url_assets/images/tet1_official_p2.png",
+            "caption": "150 MCQS | 150 MARKS | 2 HOURS"
+          },
+          "mascot_mood": "none",
+          "sfx": "whoosh"
+        },
+        {
+          "beat_id": "p3_b03",
+          "duration_hint_sec": 4.6,
+          "hud_tag": "SECTIONS 1-3",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "Child Development 30, Gujarati 30 aur English Language 30 marks ka aayega!",
+          "caption_text": "CHILD DEVELOPMENT 30, GUJARATI 30 AUR ENGLISH LANGUAGE 30 MARKS KA AAYEGA!",
+          "visual_spec": {
+            "eyebrow": "> SYLLABUS SECTIONS 1 TO 3",
+            "headline": "CDP 30 + GUJ 30 + ENG 30",
+            "subline": "90 MARKS FROM PEDAGOGY & LANGUAGES",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "studying",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p3_b04",
+          "duration_hint_sec": 4.6,
+          "hud_tag": "SECTIONS 4-5",
+          "visual_type": "terminal_card",
+          "transition": "wipe_reveal",
+          "tts_text": "Maths 30 marks aur Environment, GK, Current Trends 30 marks ka hoga!",
+          "caption_text": "MATHS 30 MARKS AUR ENVIRONMENT, GK, CURRENT TRENDS 30 MARKS KA HOGA!",
+          "visual_spec": {
+            "eyebrow": "> SYLLABUS SECTIONS 4 TO 5",
+            "headline": "MATHS 30 + ENV/GK 30",
+            "subline": "TOTAL = 5 SECTIONS x 30 = 150 MARKS",
+            "accent": "#22A7F0"
+          },
+          "mascot_mood": "thinking",
+          "sfx": "typewriter"
+        },
+        {
+          "beat_id": "p3_b05",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "NO NEGATIVE!",
+          "visual_type": "meme_cut",
+          "transition": "flash_cut",
+          "tts_text": "Sabse bada fayda: zero negative marking hai, ek bhi question mat chhodna!",
+          "caption_text": "SABSE BADA FAYDA: ZERO NEGATIVE MARKING HAI, EK BHI QUESTION MAT CHHODNA!",
+          "visual_spec": {
+            "emotion": "celebrating",
+            "meme_context": "good news zero negative marking relief attempt all questions",
+            "meme_query": "jethalal happy dance celebration",
+            "headline": "ZERO NEGATIVE = ATTEMPT ALL 150!",
+            "meme_path": "assets/memes/jethalal_happy_dance.gif",
+            "meme_id": "jethalal_happy_dance",
+            "context_match_reason": "emotion:celebrating(+4), tag:happy(+2.5), kw:jethalal(+2), kw:happy(+2), kw:dance(+2), phrase:good news(+3.5)"
+          },
+          "mascot_mood": "none",
+          "sfx": "cash_ding"
+        },
+        {
+          "beat_id": "p3_b06",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "PASSING MARKS",
+          "visual_type": "red_stamp",
+          "transition": "zoom_punch",
+          "tts_text": "General ko 60 percent yani 90 marks, reserved ko 55 percent 82 marks chahiye!",
+          "caption_text": "GENERAL KO 60 PERCENT YANI 90 MARKS, RESERVED KO 55 PERCENT 82 MARKS CHAHIYE!",
+          "visual_spec": {
+            "stamp_text": "PASS: 90 GEN | 82 RES",
+            "subline": "60% GENERAL | 55% SC/ST/SEBC/EWS/PH",
+            "accent": "#FF2E3B"
+          },
+          "mascot_mood": "alert",
+          "sfx": "stamp"
+        },
+        {
+          "beat_id": "p3_b07",
+          "duration_hint_sec": 4.2,
+          "hud_tag": "APPLY 25 DEC",
+          "visual_type": "terminal_card",
+          "transition": "cross_dissolve",
+          "tts_text": "25 December se pehle OJAS par apply karo! Save aur share karo!",
+          "caption_text": "25 DECEMBER SE PEHLE OJAS PAR APPLY KARO! SAVE AUR SHARE KARO!",
+          "visual_spec": {
+            "eyebrow": "> SERIES COMPLETE (PARTS 1-3)",
+            "headline": "OJAS.GUJARAT.GOV.IN",
+            "subline": "LAST DATE: 25 DEC | EXAM: 14 FEB",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "celebrating",
+          "sfx": "cash_ding"
+        }
+      ]
+    }
+  ]
+}

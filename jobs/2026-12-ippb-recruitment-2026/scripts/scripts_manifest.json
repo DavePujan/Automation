@@ -1,0 +1,185 @@
+{
+  "slug": "2026-12-ippb-recruitment-2026",
+  "title": "IPPB Recruitment 2026: 285 AM & Junior Associate Posts (17 in Gujarat)",
+  "status": "ACTIVE",
+  "last_date": "2027-01-10",
+  "advt_no": "IPPB/CO/HR/RECT/2026-27/03",
+  "official_urls": {
+    "website": "https://ippbonline.bank.in",
+    "apply": "https://ippbonline.bank.in/en/web/ippb/current-openings"
+  },
+  "missing_disclosures": [
+    "Exact rupee salary figures for the deputation post pay scales are not printed in the official IPPB PDF (employees elect parent cadre pay or post scale as per rules)."
+  ],
+  "parts": [
+    {
+      "part_number": 1,
+      "title": "IPPB Recruitment 2026: 285 Posts (Not For Freshers!)",
+      "thumbnail_badge": "DEPUTATION | 285",
+      "thumbnail_headline": "NOT FOR FRESHERS! 285 POSTS",
+      "thumbnail_subline": "IPPB | 17 GUJARAT | 10 JAN 2027",
+      "part_title": "IPPB Recruitment 2026: Complete 1-Reel Brief",
+      "chapter_title": "285 Posts, Deputation Rule, 17 Gujarat Seats, Eligibility, Fee & Last Date",
+      "beats": [
+        {
+          "beat_id": "p1_b01",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "BANKING ALERT",
+          "visual_type": "terminal_card",
+          "transition": "zoom_punch",
+          "tts_text": "IPPB mein 285 bank posts out! Par apply karne se pehle yeh bada rule jaan lo!",
+          "tts_devanagari": "आई पी पी बी में दो सौ पचासी बैंक पोस्ट्स आउट! पर अप्लाई करने से पहले ये बड़ा रूल जान लो!",
+          "caption_text": "IPPB MEIN 285 BANK POSTS OUT! PAR APPLY KARNE SE PEHLE YEH BADA RULE JAAN LO!",
+          "visual_spec": {
+            "eyebrow": "> INDIA POST PAYMENTS BANK",
+            "headline": "285 BANK POSTS!",
+            "subline": "WAIT! CHECK BIG ELIGIBILITY RULE FIRST",
+            "accent": "#FFE600"
+          },
+          "mascot_mood": "shocked",
+          "sfx": "vine_boom"
+        },
+        {
+          "beat_id": "p1_b02",
+          "duration_hint_sec": 5.0,
+          "hud_tag": "TRAP WARNING",
+          "visual_type": "meme_cut",
+          "transition": "flash_cut",
+          "tts_text": "Yeh freshers ke liye nahi hai! Sirf regular Govt ya PSU employees deputation par apply kar sakte hain.",
+          "tts_devanagari": "ये फ्रेशर्स के लिए नहीं है! सिर्फ़ रेगुलर गवर्नमेंट या पी एस यू एम्प्लॉयीज़ डेप्युटेशन पर अप्लाई कर सकते हैं।",
+          "caption_text": "YEH FRESHERS KE LIYE NAHI HAI! SIRF REGULAR GOVT YA PSU EMPLOYEES DEPUTATION PAR APPLY KAR SAKTE HAIN.",
+          "visual_spec": {
+            "emotion": "skeptical",
+            "meme_context": "trap warning frustrated confused eligibility catch not for freshers",
+            "meme_query": "baburao confused trap warning skeptical",
+            "headline": "NOT FOR FRESHERS! DEPUTATION ONLY",
+            "meme_path": "assets/memes/baburao_confused_glasses.gif",
+            "meme_id": "baburao_confused_glasses",
+            "context_match_reason": "emotion:skeptical(+4), tag:confused(+2.5), kw:trap(+2), kw:warning(+2), kw:baburao(+2)"
+          },
+          "mascot_mood": "none",
+          "sfx": "alert_beep"
+        },
+        {
+          "beat_id": "p1_b03",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "OFFICIAL PDF",
+          "visual_type": "url_asset",
+          "transition": "slide_left",
+          "tts_text": "India Post Payments Bank mein 176 Junior Associate aur 109 Assistant Manager posts hain!",
+          "tts_devanagari": "इंडिया पोस्ट पेमेंट्स बैंक में एक सौ छिहत्तर जूनियर एसोसिएट और एक सौ नौ असिस्टेंट मैनेजर पोस्ट्स हैं!",
+          "caption_text": "INDIA POST PAYMENTS BANK MEIN 176 JUNIOR ASSOCIATE AUR 109 ASSISTANT MANAGER POSTS HAIN!",
+          "visual_spec": {
+            "asset_path": "jobs/2026-12-ippb-recruitment-2026/url_assets/images/ippb_official_notice_p01.png",
+            "caption": "OFFICIAL IPPB NOTICE (ADVT 2026-27/03)"
+          },
+          "mascot_mood": "none",
+          "sfx": "whoosh"
+        },
+        {
+          "beat_id": "p1_b04",
+          "duration_hint_sec": 4.6,
+          "hud_tag": "GUJARAT SEATS",
+          "visual_type": "url_asset",
+          "transition": "slide_up",
+          "tts_text": "Gujarat mein bhi total 17 seats hain, Ahmedabad, Rajkot, Vadodara, Surat aur Bhuj sahit!",
+          "tts_devanagari": "गुजरात में भी टोटल सत्रह सीट्स हैं, अहमदाबाद, राजकोट, वडोदरा, सूरत और भुज सहित!",
+          "caption_text": "GUJARAT MEIN BHI TOTAL 17 SEATS HAIN, AHMEDABAD, RAJKOT, VADODARA, SURAT AUR BHUJ SAHIT!",
+          "visual_spec": {
+            "asset_path": "jobs/2026-12-ippb-recruitment-2026/url_assets/images/ippb_official_notice_p12.png",
+            "caption": "17 GUJARAT POSTS (10 JA + 7 AM)"
+          },
+          "mascot_mood": "none",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p1_b05",
+          "duration_hint_sec": 5.0,
+          "hud_tag": "JR ASSOCIATE",
+          "visual_type": "terminal_card",
+          "transition": "wipe_reveal",
+          "tts_text": "Junior Associate: Graduation, age 20 se 32, CDA Level 4 se 6 ya IDA W4 se W6!",
+          "tts_devanagari": "जूनियर एसोसिएट: ग्रेजुएशन, एज बीस से बत्तीस, सी डी ए लेवल चार से छह या आई डी ए डब्ल्यू चार से छह!",
+          "caption_text": "JUNIOR ASSOCIATE: GRADUATION, AGE 20 SE 32, CDA LEVEL 4 SE 6 YA IDA W4 SE W6!",
+          "visual_spec": {
+            "eyebrow": "> JUNIOR ASSOCIATE (176 POSTS)",
+            "headline": "AGE 20–32 | GRAD",
+            "subline": "CDA LEVEL 4–6 OR IDA W-4 TO W-6",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "studying",
+          "sfx": "typewriter"
+        },
+        {
+          "beat_id": "p1_b06",
+          "duration_hint_sec": 5.0,
+          "hud_tag": "ASST MANAGER",
+          "visual_type": "url_asset",
+          "transition": "slide_left",
+          "tts_text": "Assistant Manager: Graduation, age 20 se 35, Level 7 mein 5 saal ya Level 8 mein 3 saal!",
+          "tts_devanagari": "असिस्टेंट मैनेजर: ग्रेजुएशन, एज बीस से पैंतीस, लेवल सात में पाँच साल या लेवल आठ में तीन साल!",
+          "caption_text": "ASSISTANT MANAGER: GRADUATION, AGE 20 SE 35, LEVEL 7 MEIN 5 SAAL YA LEVEL 8 MEIN 3 SAAL!",
+          "visual_spec": {
+            "asset_path": "jobs/2026-12-ippb-recruitment-2026/url_assets/images/ippb_official_notice_p05.png",
+            "caption": "OFFICIAL ELIGIBILITY TABLE (PAGE 5)"
+          },
+          "mascot_mood": "none",
+          "sfx": "whoosh"
+        },
+        {
+          "beat_id": "p1_b07",
+          "duration_hint_sec": 4.6,
+          "hud_tag": "POSTS RULE",
+          "visual_type": "red_stamp",
+          "transition": "zoom_punch",
+          "tts_text": "Dhyan do! Dept of Posts wale sirf Junior Associate bhar sakte hain, Assistant Manager nahi!",
+          "tts_devanagari": "ध्यान दो! डिपार्टमेंट ऑफ़ पोस्ट्स वाले सिर्फ़ जूनियर एसोसिएट भर सकते हैं, असिस्टेंट मैनेजर नहीं!",
+          "caption_text": "DHYAN DO! DEPT OF POSTS WALE SIRF JUNIOR ASSOCIATE BHAR SAKTE HAIN, ASSISTANT MANAGER NAHI!",
+          "visual_spec": {
+            "stamp_text": "DOP RULE ALERT!",
+            "subline": "JA: ELIGIBLE (LVL-4) | AM: NOT ELIGIBLE",
+            "accent": "#FF2E3B"
+          },
+          "mascot_mood": "alert",
+          "sfx": "stamp"
+        },
+        {
+          "beat_id": "p1_b08",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "EXAM & FEE",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "Koi written exam nahi! Sirf 100 marks interview, 750 rupaye fee aur parent NOC zaroori.",
+          "tts_devanagari": "कोई रिटन एग्ज़ाम नहीं! सिर्फ़ सौ मार्क्स इंटरव्यू, सात सौ पचास रुपये फ़ीस और पैरेंट एन ओ सी ज़रूरी।",
+          "caption_text": "KOI WRITTEN EXAM NAHI! SIRF 100 MARKS INTERVIEW, 750 RUPAYE FEE AUR PARENT NOC ZAROORI.",
+          "visual_spec": {
+            "eyebrow": "> SELECTION & FEE (NO TA/DA)",
+            "headline": "NO WRITTEN EXAM!",
+            "subline": "100-MARK INTERVIEW | RS 750 | NOC MUST",
+            "accent": "#22A7F0"
+          },
+          "mascot_mood": "thinking",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p1_b09",
+          "duration_hint_sec": 5.0,
+          "hud_tag": "LAST DATE",
+          "visual_type": "terminal_card",
+          "transition": "slide_left",
+          "tts_text": "Tenure 3 se 5 saal. Apply 21 December se 10 January 2027 tak! Link comment blog mein hai!",
+          "tts_devanagari": "टेन्योर तीन से पाँच साल। अप्लाई इक्कीस दिसंबर से दस जनवरी दो हज़ार सत्ताईस तक! लिंक कॉमेंट ब्लॉग में है!",
+          "caption_text": "TENURE 3 SE 5 SAAL. APPLY 21 DECEMBER SE 10 JANUARY 2027 TAK! LINK COMMENT BLOG MEIN HAI!",
+          "visual_spec": {
+            "eyebrow": "> 3-5 YR TENURE | APPLY ONLINE",
+            "headline": "LAST: 10 JAN 2027",
+            "subline": "IPPBONLINE.BANK.IN | SAVE & SHARE!",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "celebrating",
+          "sfx": "cash_ding"
+        }
+      ]
+    }
+  ]
+}

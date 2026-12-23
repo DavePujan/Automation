@@ -1,0 +1,183 @@
+{
+  "slug": "2026-12-gsssb-technical-assistant-recruitment-2026",
+  "title": "GSSSB Technical Assistant Class-3 Recruitment 2026 (25 Posts)",
+  "status": "ACTIVE",
+  "last_date": "2026-12-30",
+  "official_urls": {
+    "apply": "https://ojas.gujarat.gov.in",
+    "board": "https://gsssb.gujarat.gov.in"
+  },
+  "missing_disclosures": [
+    "Exam date has not been announced yet and will be notified later on gsssb.gujarat.gov.in."
+  ],
+  "parts": [
+    {
+      "part_number": 1,
+      "title": "GSSSB Technical Assistant 2026: BCA/B.Tech Rs 49,600 Salary & Pattern",
+      "thumbnail_badge": "GSSSB | CLASS-3",
+      "thumbnail_headline": "GSSSB TECHNICAL ASSISTANT",
+      "thumbnail_subline": "BCA/B.TECH | RS 49,600 | 30 DEC",
+      "part_title": "GSSSB Technical Assistant Class-3 2026: Complete 1-Minute Guide",
+      "chapter_title": "Complete Guide: 25 Posts, Rs 49,600 Pay, BCA/B.Tech, 210-Mark Exam & Apply",
+      "beats": [
+        {
+          "beat_id": "p1_b01",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "GSSSB 2026",
+          "visual_type": "terminal_card",
+          "transition": "zoom_punch",
+          "tts_text": "BCA aur B.Tech ke liye Gujarat Government mein 49,600 salary job out!",
+          "caption_text": "BCA AUR B.TECH KE LIYE GUJARAT GOVERNMENT MEIN 49,600 SALARY JOB OUT!",
+          "visual_spec": {
+            "eyebrow": "> GSSSB ADVT 456/202627",
+            "headline": "TECHNICAL ASSISTANT",
+            "subline": "25 CLASS-3 POSTS | RS 49,600/MO",
+            "accent": "#FFE600"
+          },
+          "mascot_mood": "shocked",
+          "sfx": "vine_boom"
+        },
+        {
+          "beat_id": "p1_b02",
+          "duration_hint_sec": 4.2,
+          "hud_tag": "OFFICIAL PDF",
+          "visual_type": "url_asset",
+          "transition": "slide_left",
+          "tts_text": "GSSSB ne 25 Class 3 Technical Assistant posts nikale hain!",
+          "caption_text": "GSSSB NE 25 CLASS 3 TECHNICAL ASSISTANT POSTS NIKALE HAIN!",
+          "visual_spec": {
+            "asset_path": "jobs/2026-12-gsssb-technical-assistant-recruitment-2026/url_assets/images/gsssb_ta_p1.png",
+            "caption": "OFFICIAL GSSSB NOTICE (456/202627)"
+          },
+          "mascot_mood": "none",
+          "sfx": "whoosh"
+        },
+        {
+          "beat_id": "p1_b03",
+          "duration_hint_sec": 4.6,
+          "hud_tag": "PAY LEVEL-7",
+          "visual_type": "meme_cut",
+          "transition": "flash_cut",
+          "tts_text": "Pehle 5 saal 49,600 fixed, phir Level 7 pay 1 lakh 26 hazaar tak!",
+          "caption_text": "PEHLE 5 SAAL 49,600 FIXED, PHIR LEVEL 7 PAY 1 LAKH 26 HAZAAR TAK!",
+          "visual_spec": {
+            "emotion": "celebrating",
+            "meme_context": "salary 49600 money paisa level 7 pay scale",
+            "meme_query": "paisa hi paisa money happy",
+            "headline": "RS 49,600 -> RS 1,26,600 (L-7)",
+            "meme_path": "assets/memes/paisa_hi_paisa.gif",
+            "meme_id": "paisa_hi_paisa",
+            "context_match_reason": "tag:happy(+2.5), emotion:celebrating(+4), kw:paisa(+2), kw:salary(+2), phrase:pay scale(+3.5), kw:lakh(+2)"
+          },
+          "mascot_mood": "none",
+          "sfx": "cash_ding"
+        },
+        {
+          "beat_id": "p1_b04",
+          "duration_hint_sec": 4.6,
+          "hud_tag": "ELIGIBILITY",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "IT, CS, Electronics B.Tech, ya BCA, MCA, M.Sc IT pass apply kar sakte hain!",
+          "caption_text": "IT, CS, ELECTRONICS B.TECH, YA BCA, MCA, M.SC IT PASS APPLY KAR SAKTE HAIN!",
+          "visual_spec": {
+            "eyebrow": "> DEGREE & AGE (18-37 YRS)",
+            "headline": "B.TECH / BCA / MCA",
+            "subline": "AGE 18 TO 37 YRS + GUJARATI/HINDI",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "studying",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p1_b05",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "FEE REFUND!",
+          "visual_type": "meme_cut",
+          "transition": "flash_cut",
+          "tts_text": "Good news! General 500 aur Reserved 400 fee exam dene par refund hogi!",
+          "caption_text": "GOOD NEWS! GENERAL 500 AUR RESERVED 400 FEE EXAM DENE PAR REFUND HOGI!",
+          "visual_spec": {
+            "emotion": "celebrating",
+            "meme_context": "good news fee refund zero fees money back celebration",
+            "meme_query": "jethalal happy dance celebration",
+            "headline": "100% FEE REFUND ON EXAM!",
+            "meme_path": "assets/memes/jethalal_happy_dance.gif",
+            "meme_id": "jethalal_happy_dance",
+            "context_match_reason": "emotion:celebrating(+4), tag:happy(+2.5), kw:jethalal(+2), kw:happy(+2), kw:dance(+2), phrase:zero fee(+3.5), phrase:good news(+3.5)"
+          },
+          "mascot_mood": "none",
+          "sfx": "cash_ding"
+        },
+        {
+          "beat_id": "p1_b06",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "EXAM PATTERN",
+          "visual_type": "terminal_card",
+          "transition": "wipe_reveal",
+          "tts_text": "Single exam 210 questions, 210 marks aur 3 ghante ka hoga!",
+          "caption_text": "SINGLE EXAM 210 QUESTIONS, 210 MARKS AUR 3 GHANTE KA HOGA!",
+          "visual_spec": {
+            "eyebrow": "> CBRT / OMR SELECTION",
+            "headline": "210 MARKS | 3 HOURS",
+            "subline": "PART-A: 90 | PART-B TECHNICAL: 120",
+            "accent": "#22A7F0"
+          },
+          "mascot_mood": "thinking",
+          "sfx": "typewriter"
+        },
+        {
+          "beat_id": "p1_b07",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "PART A + B",
+          "visual_type": "terminal_card",
+          "transition": "slide_left",
+          "tts_text": "Part A mein Reasoning, Maths, GK 90; Part B mein CS, Cyber Security 120 marks!",
+          "tts_devanagari": "पार्ट ए में रीज़निंग, मैथ्स, जी के नब्बे; पार्ट बी में सी एस, साइबर सिक्योरिटी एक सौ बीस मार्क्स!",
+          "caption_text": "PART A MEIN REASONING, MATHS, GK 90; PART B MEIN CS, CYBER SECURITY 120 MARKS!",
+          "visual_spec": {
+            "eyebrow": "> SYLLABUS SPLIT",
+            "headline": "90 GK + 120 TECH CS/IT",
+            "subline": "DSA, DBMS, SOFTWARE, E-GOVERNANCE",
+            "accent": "#FFE600"
+          },
+          "mascot_mood": "studying",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p1_b08",
+          "duration_hint_sec": 4.2,
+          "hud_tag": "-0.25 PENALTY",
+          "visual_type": "red_stamp",
+          "transition": "zoom_punch",
+          "tts_text": "Har wrong answer par 0.25 negative marking kategi!",
+          "caption_text": "HAR WRONG ANSWER PAR 0.25 NEGATIVE MARKING KATEGI!",
+          "visual_spec": {
+            "stamp_text": "-0.25 NEGATIVE MARKING!",
+            "subline": "CHECK BANK DETAILS FOR REFUND",
+            "accent": "#FF2E3B"
+          },
+          "mascot_mood": "alert",
+          "sfx": "stamp"
+        },
+        {
+          "beat_id": "p1_b09",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "APPLY 30 DEC",
+          "visual_type": "terminal_card",
+          "transition": "cross_dissolve",
+          "tts_text": "Last date 30 December, fee 2 January tak OJAS par bharo! Save aur share karo!",
+          "caption_text": "LAST DATE 30 DECEMBER, FEE 2 JANUARY TAK OJAS PAR BHARO! SAVE AUR SHARE KARO!",
+          "visual_spec": {
+            "eyebrow": "> APPLY ONLINE NOW",
+            "headline": "OJAS.GUJARAT.GOV.IN",
+            "subline": "FORM: 30 DEC | FEE: 2 JAN 2027",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "celebrating",
+          "sfx": "cash_ding"
+        }
+      ]
+    }
+  ]
+}

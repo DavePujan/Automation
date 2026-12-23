@@ -1,0 +1,152 @@
+{
+  "slug": "bjmc-ahmedabad-recruitment-2026-walk-in-for-15-research-scientist-staff-nurse-deo-mts-post",
+  "title": "BJMC Ahmedabad Walk-In Recruitment 2026: 15 Posts (Rs 18K to 67K)",
+  "status": "ACTIVE",
+  "last_date": "2026-12-28",
+  "official_urls": {
+    "website": "https://bjmcabd.edu.in/",
+    "pdf": "https://bjmcabd.edu.in/wp-content/uploads/2026/12/Advertisement_for_ICMR_project_staff_December_2026.pdf"
+  },
+  "missing_disclosures": [
+    "No application fee is mentioned in the official BJMC Ahmedabad ICMR recruitment PDF."
+  ],
+  "parts": [
+    {
+      "part_number": 1,
+      "title": "BJMC Ahmedabad Walk-In 2026: 15 Posts, Rs 18K to 67K Salary",
+      "thumbnail_badge": "WALK-IN | AHMEDABAD",
+      "thumbnail_headline": "BJMC CIVIL HOSPITAL 15 POSTS",
+      "thumbnail_subline": "10TH TO MBBS | RS 18K-67K | 28 DEC",
+      "part_title": "BJMC Ahmedabad Walk-In Recruitment 2026: Complete 1-Reel Brief",
+      "chapter_title": "Complete Brief: 15 ICMR Posts, Salaries, Walk-In Dates & Venue",
+      "beats": [
+        {
+          "beat_id": "p1_b01",
+          "duration_hint_sec": 4.2,
+          "hud_tag": "WALK-IN JOB",
+          "visual_type": "terminal_card",
+          "transition": "zoom_punch",
+          "tts_text": "10th pass se MBBS tak Civil Hospital Ahmedabad mein direct walk in, 67,000 salary!",
+          "tts_devanagari": "दसवीं पास से एम बी बी एस तक सिविल हॉस्पिटल अहमदाबाद में डायरेक्ट वॉक इन, सड़सठ हज़ार सैलरी!",
+          "caption_text": "10TH PASS SE MBBS TAK CIVIL HOSPITAL AHMEDABAD MEIN DIRECT WALK IN, 67,000 SALARY!",
+          "visual_spec": {
+            "eyebrow": "> BJMC AHMEDABAD (ICMR PROJECT)",
+            "headline": "15 WALK-IN POSTS!",
+            "subline": "10TH TO MBBS | RS 18,000 - 67,000",
+            "accent": "#FFE600"
+          },
+          "mascot_mood": "shocked",
+          "sfx": "vine_boom"
+        },
+        {
+          "beat_id": "p1_b02",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "OFFICIAL PDF",
+          "visual_type": "url_asset",
+          "transition": "slide_left",
+          "tts_text": "B.J. Medical College Microbiology department mein 15 temporary contractual posts hain!",
+          "tts_devanagari": "बी जे मेडिकल कॉलेज माइक्रोबायोलॉजी डिपार्टमेंट में पंद्रह टेम्परेरी कॉन्ट्रैक्चुअल पोस्ट्स हैं!",
+          "caption_text": "B.J. MEDICAL COLLEGE MICROBIOLOGY DEPARTMENT MEIN 15 TEMPORARY CONTRACTUAL POSTS HAIN!",
+          "visual_spec": {
+            "asset_path": "jobs/bjmc-ahmedabad-recruitment-2026-walk-in-for-15-research-scientist-staff-nurse-deo-mts-post/url_assets/images/bjmc_official_p1.png",
+            "caption": "OFFICIAL BJMC AHMEDABAD ICMR NOTICE"
+          },
+          "mascot_mood": "none",
+          "sfx": "whoosh"
+        },
+        {
+          "beat_id": "p1_b03",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "28 DEC INTERVIEW",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "28 December ko Scientist Non Medical 56,000, Research Assistant 35,000 aur Lab Tech 28,000!",
+          "tts_devanagari": "अट्ठाईस दिसंबर को साइंटिस्ट नॉन मेडिकल छप्पन हज़ार, रिसर्च असिस्टेंट पैंतीस हज़ार और लैब टेक अट्ठाईस हज़ार!",
+          "caption_text": "28 DECEMBER KO SCIENTIST NON MEDICAL 56,000, RESEARCH ASSISTANT 35,000 AUR LAB TECH 28,000!",
+          "visual_spec": {
+            "eyebrow": "> 28 DEC 2026 (9 POSTS, MAX 35 YRS)",
+            "headline": "RS 28K TO 56K + HRA",
+            "subline": "SCIENTIST (2) | ASST (2) | LAB TECH (5)",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "studying",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p1_b04",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "29 DEC INTERVIEW",
+          "visual_type": "meme_cut",
+          "transition": "flash_cut",
+          "tts_text": "29 December ko MBBS Scientist 67,000 plus HRA aur Staff Nurse 35,000 salary!",
+          "tts_devanagari": "उनतीस दिसंबर को एम बी बी एस साइंटिस्ट सड़सठ हज़ार प्लस एच आर ए और स्टाफ़ नर्स पैंतीस हज़ार सैलरी!",
+          "caption_text": "29 DECEMBER KO MBBS SCIENTIST 67,000 PLUS HRA AUR STAFF NURSE 35,000 SALARY!",
+          "visual_spec": {
+            "emotion": "celebrating",
+            "meme_context": "high salary 67000 money paisa medical scientist staff nurse",
+            "meme_query": "paisa hi paisa money happy",
+            "headline": "29 DEC: RS 67,000 + HRA & RS 35K",
+            "meme_path": "assets/memes/paisa_hi_paisa.gif",
+            "meme_id": "paisa_hi_paisa",
+            "context_match_reason": "tag:happy(+2.5), emotion:celebrating(+4), kw:paisa(+2), kw:salary(+2)"
+          },
+          "mascot_mood": "none",
+          "sfx": "cash_ding"
+        },
+        {
+          "beat_id": "p1_b05",
+          "duration_hint_sec": 4.6,
+          "hud_tag": "30 DEC INTERVIEW",
+          "visual_type": "terminal_card",
+          "transition": "wipe_reveal",
+          "tts_text": "30 December ko Graduate CCC Data Entry 20,000 aur 10th pass MTS 18,000 posts hain!",
+          "tts_devanagari": "तीस दिसंबर को ग्रेजुएट सी सी सी डेटा एंट्री बीस हज़ार और दसवीं पास एम टी एस अठारह हज़ार पोस्ट्स हैं!",
+          "caption_text": "30 DECEMBER KO GRADUATE CCC DATA ENTRY 20,000 AUR 10TH PASS MTS 18,000 POSTS HAIN!",
+          "visual_spec": {
+            "eyebrow": "> 30 DEC 2026 (4 POSTS)",
+            "headline": "DEO 20K | MTS 18K",
+            "subline": "DEO: GRAD+CCC (30Y) | MTS: 10TH+2YR (27Y)",
+            "accent": "#22A7F0"
+          },
+          "mascot_mood": "thinking",
+          "sfx": "typewriter"
+        },
+        {
+          "beat_id": "p1_b06",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "SELECTION RULE",
+          "visual_type": "red_stamp",
+          "transition": "zoom_punch",
+          "tts_text": "Walk in ke saath MCQ ya typing test ho sakta hai, har post ka alag form le jaana!",
+          "tts_devanagari": "वॉक इन के साथ एम सी क्यू या टाइपिंग टेस्ट हो सकता है, हर पोस्ट का अलग फ़ॉर्म ले जाना!",
+          "caption_text": "WALK IN KE SAATH MCQ YA TYPING TEST HO SAKTA HAI, HAR POST KA ALAG FORM LE JAANA!",
+          "visual_spec": {
+            "stamp_text": "9:30 AM SHARP!",
+            "subline": "ORIGINALS + COPIES + PHOTO ID",
+            "accent": "#FF2E3B"
+          },
+          "mascot_mood": "alert",
+          "sfx": "stamp"
+        },
+        {
+          "beat_id": "p1_b07",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "VENUE & PORTAL",
+          "visual_type": "terminal_card",
+          "transition": "slide_left",
+          "tts_text": "Venue Civil Hospital Asarwa Ahmedabad, PDF bjmcabd.edu.in par dekho! Save aur share karo!",
+          "tts_devanagari": "वेन्यू सिविल हॉस्पिटल असरवा अहमदाबाद, पी डी एफ़ बी जे एम सी ए बी डी डॉट ई डी यू डॉट इन पर देखो! सेव और शेयर करो!",
+          "caption_text": "VENUE CIVIL HOSPITAL ASARWA AHMEDABAD, PDF BJMCABD.EDU.IN PAR DEKHO! SAVE AUR SHARE KARO!",
+          "visual_spec": {
+            "eyebrow": "> MICROBIOLOGY DEPT, 2ND FLOOR",
+            "headline": "BJMCABD.EDU.IN",
+            "subline": "ASARWA, AHMEDABAD | NO FEE MENTIONED",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "celebrating",
+          "sfx": "cash_ding"
+        }
+      ]
+    }
+  ]
+}

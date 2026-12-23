@@ -1,0 +1,402 @@
+{
+  "slug": "2026-12-ssb-deputation-recruitment-2025",
+  "title": "SSB Judge Attorney General Recruitment 2026: Level-13 Rs 2.15 Lakh Pay",
+  "status": "ACTIVE",
+  "last_date": "2027-02-10",
+  "official_urls": {
+    "website": "https://www.ssb.gov.in",
+    "recruitment": "https://www.recruitment.ssb.gov.in"
+  },
+  "missing_disclosures": [
+    "No application fee is mentioned in the official SSB deputation/re-employment circular (No. I/SSB/Pers-IV/Dep-In(JAG)/2025/(CN-24644)/)."
+  ],
+  "parts": [
+    {
+      "part_number": 1,
+      "title": "SSB JAG Recruitment 2026 Part 1: 4 Officer Posts & Level-13 Salary",
+      "thumbnail_badge": "PART 1 | VACANCY",
+      "thumbnail_headline": "SSB JAG LEVEL-13 OFFICER",
+      "thumbnail_subline": "LAW DEGREE | RS 2.15L | 10 FEB",
+      "part_title": "SSB JAG Recruitment 2026 Part 1: 4 Posts, Level-13 Pay & 10 Feb Last Date",
+      "chapter_title": "Chapter 1: 4 JAG Officer Vacancies, Level-13 Pay & 10 Feb Deadline",
+      "beats": [
+        {
+          "beat_id": "p1_b01",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "PART 1 | VACANCY",
+          "visual_type": "terminal_card",
+          "transition": "zoom_punch",
+          "tts_text": "Part 1! Law officers ke liye SSB mein Level 13, 2 lakh 15 hazaar salary!",
+          "caption_text": "PART 1! LAW OFFICERS KE LIYE SSB MEIN LEVEL 13, 2 LAKH 15 HAZAAR SALARY!",
+          "visual_spec": {
+            "eyebrow": "> PART 1 | MINISTRY OF HOME AFFAIRS",
+            "headline": "SSB JAG LEVEL-13!",
+            "subline": "UP TO RS 2,15,900 | 4 OFFICER POSTS",
+            "accent": "#FFE600"
+          },
+          "mascot_mood": "shocked",
+          "sfx": "vine_boom"
+        },
+        {
+          "beat_id": "p1_b02",
+          "duration_hint_sec": 4.6,
+          "hud_tag": "OFFICIAL NOTICE",
+          "visual_type": "url_asset",
+          "transition": "slide_left",
+          "tts_text": "Sashastra Seema Bal ne Additional aur Deputy JAG ke 4 posts nikale hain!",
+          "caption_text": "SASHASTRA SEEMA BAL NE ADDITIONAL AUR DEPUTY JAG KE 4 POSTS NIKALE HAIN!",
+          "visual_spec": {
+            "asset_path": "jobs/2026-12-ssb-deputation-recruitment-2025/url_assets/images/ssb_official_notice.jpg",
+            "caption": "OFFICIAL SSB CIRCULAR (CN-24644)"
+          },
+          "mascot_mood": "none",
+          "sfx": "whoosh"
+        },
+        {
+          "beat_id": "p1_b03",
+          "duration_hint_sec": 4.6,
+          "hud_tag": "PAY LEVEL-13",
+          "visual_type": "meme_cut",
+          "transition": "flash_cut",
+          "tts_text": "Additional JAG ki 3 posts hain, pay 1 lakh 23 hazaar se 2 lakh 15 hazaar!",
+          "caption_text": "ADDITIONAL JAG KI 3 POSTS HAIN, PAY 1 LAKH 23 HAZAAR SE 2 LAKH 15 HAZAAR!",
+          "visual_spec": {
+            "emotion": "celebrating",
+            "meme_context": "high salary pay scale money paisa 2 lakh officer",
+            "meme_query": "paisa hi paisa money happy",
+            "headline": "ADDL JAG: RS 1,23,100 - 2,15,900",
+            "meme_path": "assets/memes/paisa_hi_paisa.gif",
+            "meme_id": "paisa_hi_paisa",
+            "context_match_reason": "tag:happy(+2.5), emotion:celebrating(+4), kw:paisa(+2), kw:salary(+2), phrase:pay scale(+3.5), kw:lakh(+2)"
+          },
+          "mascot_mood": "none",
+          "sfx": "cash_ding"
+        },
+        {
+          "beat_id": "p1_b04",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "PAY LEVEL-11",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "Deputy JAG ki 1 post hai, Level 11 salary 67,700 se 2 lakh 8 hazaar!",
+          "caption_text": "DEPUTY JAG KI 1 POST HAI, LEVEL 11 SALARY 67,700 SE 2 LAKH 8 HAZAAR!",
+          "visual_spec": {
+            "eyebrow": "> DEPUTY COMMANDANT RANK",
+            "headline": "RS 67,700 - 2,08,700",
+            "subline": "1 POST | 7TH CPC PAY LEVEL-11",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "studying",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p1_b05",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "DEPUTATION MODE",
+          "visual_type": "terminal_card",
+          "transition": "wipe_reveal",
+          "tts_text": "Yeh deputation aur Ex-Servicemen re-employment bharti hai, 56 saal tak eligible!",
+          "caption_text": "YEH DEPUTATION AUR EX-SERVICEMEN RE-EMPLOYMENT BHARTI HAI, 56 SAAL TAK ELIGIBLE!",
+          "visual_spec": {
+            "eyebrow": "> APPOINTMENT MODE",
+            "headline": "DEPUTATION / EX-SERVICEMEN",
+            "subline": "MAX AGE 56 YRS | MAX 3 YRS TENURE",
+            "accent": "#22A7F0"
+          },
+          "mascot_mood": "thinking",
+          "sfx": "typewriter"
+        },
+        {
+          "beat_id": "p1_b06",
+          "duration_hint_sec": 4.2,
+          "hud_tag": "LAST DATE",
+          "visual_type": "red_stamp",
+          "transition": "zoom_punch",
+          "tts_text": "Offline form 10 February 2027 tak New Delhi bhejna hoga!",
+          "caption_text": "OFFLINE FORM 10 FEBRUARY 2027 TAK NEW DELHI BHEJNA HOGA!",
+          "visual_spec": {
+            "stamp_text": "LAST DATE: 10 FEB 2027",
+            "subline": "60 DAYS FROM EMPLOYMENT NEWS",
+            "accent": "#FF2E3B"
+          },
+          "mascot_mood": "alert",
+          "sfx": "stamp"
+        },
+        {
+          "beat_id": "p1_b07",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "NEXT: PART 2",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "Part 2 mein Law degree, Level 10 se 13 eligibility aur SHAPE 1 rule dekho!",
+          "caption_text": "PART 2 MEIN LAW DEGREE, LEVEL 10 SE 13 ELIGIBILITY AUR SHAPE 1 RULE DEKHO!",
+          "visual_spec": {
+            "eyebrow": "> NEXT REEL: PART 2",
+            "headline": "WATCH PART 2 NOW",
+            "subline": "LAW DEGREE | PAY LEVEL | SHAPE-1",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "celebrating",
+          "sfx": "cash_ding"
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "title": "SSB JAG Recruitment 2026 Part 2: Law Eligibility, Age 56 & SHAPE-1",
+      "thumbnail_badge": "PART 2 | ELIGIBILITY",
+      "thumbnail_headline": "LAW OFFICER RS 2.15L PAY",
+      "thumbnail_subline": "PART 2 | AGE 56 | SHAPE-1 | 10 FEB",
+      "part_title": "SSB JAG Recruitment 2026 Part 2: Law Degree, Service Experience & SHAPE-1",
+      "chapter_title": "Chapter 2: Law Degree, Level-10 to 13 Experience & Ex-Servicemen",
+      "beats": [
+        {
+          "beat_id": "p2_b01",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "PART 2 | RECAP",
+          "visual_type": "terminal_card",
+          "transition": "zoom_punch",
+          "tts_text": "Part 2! Part 1 mein SSB JAG 2.15 lakh salary dekhi, ab eligibility samjho!",
+          "caption_text": "PART 2! PART 1 MEIN SSB JAG 2.15 LAKH SALARY DEKHI, AB ELIGIBILITY SAMJHO!",
+          "visual_spec": {
+            "eyebrow": "> PART 2 (PREV: 4 POSTS & RS 2.15L)",
+            "headline": "ELIGIBILITY & AGE 56",
+            "subline": "LAW DEGREE + SERVICE EXPERIENCE",
+            "accent": "#FFE600"
+          },
+          "mascot_mood": "shocked",
+          "sfx": "vine_boom"
+        },
+        {
+          "beat_id": "p2_b02",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "LAW DEGREE",
+          "visual_type": "url_asset",
+          "transition": "slide_left",
+          "tts_text": "Recognized university se Law degree aur SHAPE 1 medical category zaroori hai!",
+          "caption_text": "RECOGNIZED UNIVERSITY SE LAW DEGREE AUR SHAPE 1 MEDICAL CATEGORY ZAROORI HAI!",
+          "visual_spec": {
+            "asset_path": "jobs/2026-12-ssb-deputation-recruitment-2025/url_assets/images/ssb_official_notice.jpg",
+            "caption": "LAW DEGREE + MEDICAL CATEGORY SHAPE-1"
+          },
+          "mascot_mood": "none",
+          "sfx": "whoosh"
+        },
+        {
+          "beat_id": "p2_b03",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "ADDL JAG (L-13)",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "Additional JAG ke liye Level 13, 12 ya 11 officer plus 15 saal legal experience!",
+          "caption_text": "ADDITIONAL JAG KE LIYE LEVEL 13, 12 YA 11 OFFICER PLUS 15 SAAL LEGAL EXPERIENCE!",
+          "visual_spec": {
+            "eyebrow": "> ADDITIONAL JAG (3 POSTS)",
+            "headline": "15 YRS LEGAL EXP",
+            "subline": "LEVEL 13 / 5 YR L-12 / 10 YR L-11 / JUDICIAL",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "studying",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p2_b04",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "DY JAG (L-11)",
+          "visual_type": "terminal_card",
+          "transition": "wipe_reveal",
+          "tts_text": "Deputy JAG ke liye Level 11 plus 6 saal, ya Assistant Commandant 6 saal!",
+          "caption_text": "DEPUTY JAG KE LIYE LEVEL 11 PLUS 6 SAAL, YA ASSISTANT COMMANDANT 6 SAAL!",
+          "visual_spec": {
+            "eyebrow": "> DEPUTY JAG (1 POST)",
+            "headline": "6 YRS EXP | LEVEL-10 OK",
+            "subline": "LEVEL-11 (6 YR) OR ASST CMDT + 5 YR LEGAL",
+            "accent": "#22A7F0"
+          },
+          "mascot_mood": "thinking",
+          "sfx": "typewriter"
+        },
+        {
+          "beat_id": "p2_b05",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "EX-SERVICEMEN",
+          "visual_type": "meme_cut",
+          "transition": "flash_cut",
+          "tts_text": "Good news! Armed Forces Colonel, Lt Colonel aur Major bhi eligible hain!",
+          "caption_text": "GOOD NEWS! ARMED FORCES COLONEL, LT COLONEL AUR MAJOR BHI ELIGIBLE HAIN!",
+          "visual_spec": {
+            "emotion": "celebrating",
+            "meme_context": "good news ex servicemen armed forces celebration happy",
+            "meme_query": "jethalal happy dance celebration",
+            "headline": "EX-SERVICEMEN: COL / LT COL / MAJOR",
+            "meme_path": "assets/memes/jethalal_happy_dance.gif",
+            "meme_id": "jethalal_happy_dance",
+            "context_match_reason": "emotion:celebrating(+4), tag:happy(+2.5), kw:jethalal(+2), kw:happy(+2), kw:dance(+2), phrase:good news(+3.5)"
+          },
+          "mascot_mood": "none",
+          "sfx": "cash_ding"
+        },
+        {
+          "beat_id": "p2_b06",
+          "duration_hint_sec": 4.2,
+          "hud_tag": "PROMOTION BAN",
+          "visual_type": "red_stamp",
+          "transition": "zoom_punch",
+          "tts_text": "Upper age 56 saal hai aur deputation par promotion bilkul nahi milegi!",
+          "caption_text": "UPPER AGE 56 SAAL HAI AUR DEPUTATION PAR PROMOTION BILKUL NAHI MILEGI!",
+          "visual_spec": {
+            "stamp_text": "MAX AGE 56 | NO PROMOTION",
+            "subline": "ORDINARY DEPUTATION MAX 3 YEARS",
+            "accent": "#FF2E3B"
+          },
+          "mascot_mood": "alert",
+          "sfx": "stamp"
+        },
+        {
+          "beat_id": "p2_b07",
+          "duration_hint_sec": 4.6,
+          "hud_tag": "NEXT: PART 3",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "Part 3 mein offline Annexure 1 form, 7 documents aur Delhi address dekho!",
+          "caption_text": "PART 3 MEIN OFFLINE ANNEXURE 1 FORM, 7 DOCUMENTS AUR DELHI ADDRESS DEKHO!",
+          "visual_spec": {
+            "eyebrow": "> NEXT REEL: PART 3",
+            "headline": "WATCH PART 3 NOW",
+            "subline": "ANNEXURE-I | 7 DOCS | DELHI ADDRESS",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "celebrating",
+          "sfx": "cash_ding"
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "title": "SSB JAG Recruitment 2026 Part 3: Annexure-I Form, 7 Docs & Address",
+      "thumbnail_badge": "PART 3 | APPLY",
+      "thumbnail_headline": "SSB JAG: 7 DOCS & ADDRESS",
+      "thumbnail_subline": "PART 3 | LAW RS 2.15L | 10 FEB",
+      "part_title": "SSB JAG Recruitment 2026 Part 3: Annexure-I, 7 Enclosures & New Delhi Address",
+      "chapter_title": "Chapter 3: Annexure-I Proforma, 7 Enclosures & Proper Channel Rules",
+      "beats": [
+        {
+          "beat_id": "p3_b01",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "PART 3 | RECAP",
+          "visual_type": "terminal_card",
+          "transition": "zoom_punch",
+          "tts_text": "Part 3! Part 2 mein Law aur SHAPE 1 eligibility dekhi, ab apply process dekho!",
+          "caption_text": "PART 3! PART 2 MEIN LAW AUR SHAPE 1 ELIGIBILITY DEKHI, AB APPLY PROCESS DEKHO!",
+          "visual_spec": {
+            "eyebrow": "> PART 3 (PREV: LAW + SHAPE-1)",
+            "headline": "HOW TO APPLY OFFLINE",
+            "subline": "RS 2.15L LEVEL-13 | 7 REQUIRED DOCS",
+            "accent": "#FFE600"
+          },
+          "mascot_mood": "shocked",
+          "sfx": "vine_boom"
+        },
+        {
+          "beat_id": "p3_b02",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "ANNEXURE-I",
+          "visual_type": "url_asset",
+          "transition": "slide_left",
+          "tts_text": "Form Annexure 1 proforma mein duplicate bharna hai aur cadre se countersign karwana hai!",
+          "caption_text": "FORM ANNEXURE 1 PROFORMA MEIN DUPLICATE BHARNA HAI AUR CADRE SE COUNTERSIGN KARWANA HAI!",
+          "visual_spec": {
+            "asset_path": "jobs/2026-12-ssb-deputation-recruitment-2025/url_assets/images/ssb_official_notice.jpg",
+            "caption": "ANNEXURE-I IN DUPLICATE + COUNTERSIGNED"
+          },
+          "mascot_mood": "none",
+          "sfx": "whoosh"
+        },
+        {
+          "beat_id": "p3_b03",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "DOCS 1 TO 4",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "Last 5 saal ke APARs, Vigilance clearance aur 10 saal ka no-penalty certificate lagao!",
+          "caption_text": "LAST 5 SAAL KE APARS, VIGILANCE CLEARANCE AUR 10 SAAL KA NO-PENALTY CERTIFICATE LAGAO!",
+          "visual_spec": {
+            "eyebrow": "> ENCLOSURES LIST (1-4)",
+            "headline": "5 YR APAR + VIGILANCE",
+            "subline": "+ INTEGRITY + 10 YR NO-PENALTY CERT",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "studying",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p3_b04",
+          "duration_hint_sec": 4.6,
+          "hud_tag": "DOCS 5 TO 7",
+          "visual_type": "terminal_card",
+          "transition": "wipe_reveal",
+          "tts_text": "Law degree, experience proof, service verification aur SSB option form bhi attach karo!",
+          "caption_text": "LAW DEGREE, EXPERIENCE PROOF, SERVICE VERIFICATION AUR SSB OPTION FORM BHI ATTACH KARO!",
+          "visual_spec": {
+            "eyebrow": "> ENCLOSURES LIST (5-7)",
+            "headline": "LAW + EXP + OPTION FORM",
+            "subline": "ALL ATTESTED BY UNDER SECRETARY+",
+            "accent": "#22A7F0"
+          },
+          "mascot_mood": "thinking",
+          "sfx": "typewriter"
+        },
+        {
+          "beat_id": "p3_b05",
+          "duration_hint_sec": 4.2,
+          "hud_tag": "NO WITHDRAWAL",
+          "visual_type": "red_stamp",
+          "transition": "zoom_punch",
+          "tts_text": "Selection ke baad candidate apna naam bilkul withdraw nahi kar sakta!",
+          "caption_text": "SELECTION KE BAAD CANDIDATE APNA NAAM BILKUL WITHDRAW NAHI KAR SAKTA!",
+          "visual_spec": {
+            "stamp_text": "NO WITHDRAWAL ALLOWED!",
+            "subline": "INCOMPLETE / LATE FORMS REJECTED",
+            "accent": "#FF2E3B"
+          },
+          "mascot_mood": "alert",
+          "sfx": "stamp"
+        },
+        {
+          "beat_id": "p3_b06",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "DELHI ADDRESS",
+          "visual_type": "terminal_card",
+          "transition": "slide_left",
+          "tts_text": "Form Second in Command Pers 4, SSB, East Block 5, R K Puram New Delhi bhejo!",
+          "caption_text": "FORM SECOND IN COMMAND PERS 4, SSB, EAST BLOCK 5, R K PURAM NEW DELHI BHEJO!",
+          "visual_spec": {
+            "eyebrow": "> SEND BY PROPER CHANNEL",
+            "headline": "EAST BLOCK-V, R.K. PURAM",
+            "subline": "2IC (PERS-IV), DG SSB, NEW DELHI-110066",
+            "accent": "#FFE600"
+          },
+          "mascot_mood": "studying",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p3_b07",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "10 FEB DEADLINE",
+          "visual_type": "terminal_card",
+          "transition": "cross_dissolve",
+          "tts_text": "Last date 10 February 2027 hai, official website ssb.gov.in check karo!",
+          "caption_text": "LAST DATE 10 FEBRUARY 2027 HAI, OFFICIAL WEBSITE SSB.GOV.IN CHECK KARO!",
+          "visual_spec": {
+            "eyebrow": "> SERIES COMPLETE (PARTS 1-3)",
+            "headline": "WWW.SSB.GOV.IN",
+            "subline": "DEADLINE: 10 FEB 2027 | SAVE & SHARE",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "celebrating",
+          "sfx": "cash_ding"
+        }
+      ]
+    }
+  ]
+}

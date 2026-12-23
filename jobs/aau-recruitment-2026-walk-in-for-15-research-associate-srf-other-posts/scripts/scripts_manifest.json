@@ -1,0 +1,187 @@
+{
+  "slug": "aau-recruitment-2026-walk-in-for-15-research-associate-srf-other-posts",
+  "title": "AAU Anand Revised Walk-In Recruitment 2026-27: 10 Posts (6 Jan 2027)",
+  "status": "ACTIVE",
+  "last_date": "2027-01-06",
+  "advt_no": "AAU/DR/RES/T-3/5829-36/2026",
+  "superseded_advt_no": "AAU/DR/RES/T-3/5716-23/2026",
+  "official_urls": {
+    "website": "https://www.aau.in",
+    "careers": "https://www.aau.in/careers-list",
+    "pdf": "https://aau.in/sites/default/files/walkin_revised_ra_srf_agri_assi_career_dec_2026_0.pdf"
+  },
+  "missing_disclosures": [
+    "No application fee is mentioned in the official revised AAU notification PDF (AAU/DR/RES/T-3/5829-36/2026)."
+  ],
+  "parts": [
+    {
+      "part_number": 1,
+      "title": "AAU Anand Walk-In Revised 2027: 10 Posts, Rs 25K to 72,360",
+      "thumbnail_badge": "REVISED | 6 JAN",
+      "thumbnail_headline": "23 DEC CANCEL! 10 POSTS",
+      "thumbnail_subline": "AAU | RS 25K-72.3K | 6 JAN 2027",
+      "part_title": "AAU Anand Revised Walk-In 2027: Complete 1-Reel Brief",
+      "chapter_title": "Revised Notice: 15->10 Posts, Salaries, Eligibility, Bio-Data & 6 Jan Venue",
+      "beats": [
+        {
+          "beat_id": "p1_b01",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "REVISED UPDATE",
+          "visual_type": "terminal_card",
+          "transition": "zoom_punch",
+          "tts_text": "AAU Anand walk in update! Purani 23 December wali bharti cancel, ab 6 January 2027!",
+          "tts_devanagari": "ए ए यू आनंद वॉक इन अपडेट! पुरानी तेईस दिसंबर वाली भर्ती कैंसल, अब छह जनवरी दो हज़ार सत्ताईस!",
+          "caption_text": "AAU ANAND WALK IN UPDATE! PURANI 23 DECEMBER WALI BHARTI CANCEL, AB 6 JANUARY 2027!",
+          "visual_spec": {
+            "eyebrow": "> ANAND AGRICULTURAL UNIVERSITY",
+            "headline": "23 DEC CANCEL!",
+            "subline": "NEW WALK-IN: 6 JAN 2027 | 10 POSTS",
+            "accent": "#FF2E3B"
+          },
+          "mascot_mood": "shocked",
+          "sfx": "vine_boom"
+        },
+        {
+          "beat_id": "p1_b02",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "OFFICIAL PDF",
+          "visual_type": "url_asset",
+          "transition": "slide_left",
+          "tts_text": "15 nahi ab sirf 10 posts hain! Lab, Office, Computer Operator aur Driver cancel ho gaye.",
+          "tts_devanagari": "पंद्रह नहीं अब सिर्फ़ दस पोस्ट्स हैं! लैब, ऑफ़िस, कम्प्यूटर ऑपरेटर और ड्राइवर कैंसल हो गए।",
+          "caption_text": "15 NAHI AB SIRF 10 POSTS HAIN! LAB, OFFICE, COMPUTER OPERATOR AUR DRIVER CANCEL HO GAYE.",
+          "visual_spec": {
+            "asset_path": "jobs/aau-recruitment-2026-walk-in-for-15-research-associate-srf-other-posts/url_assets/images/aau_official_notice_page1.png",
+            "caption": "OFFICIAL AAU REVISED NOTICE (18 DEC 2026)"
+          },
+          "mascot_mood": "none",
+          "sfx": "whoosh"
+        },
+        {
+          "beat_id": "p1_b03",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "HIGH PAY SCALE",
+          "visual_type": "meme_cut",
+          "transition": "flash_cut",
+          "tts_text": "Research Associate ke 2 post par salary 72,360 rupaye per month hai!",
+          "tts_devanagari": "रिसर्च एसोसिएट के दो पोस्ट पर सैलरी बहत्तर हज़ार तीन सौ साठ रुपये पर मंथ है!",
+          "caption_text": "RESEARCH ASSOCIATE KE 2 POST PAR SALARY 72,360 RUPAYE PER MONTH HAI!",
+          "visual_spec": {
+            "emotion": "celebrating",
+            "meme_context": "high salary 72360 money paisa research associate",
+            "meme_query": "paisa hi paisa money happy",
+            "headline": "RA (02 POSTS): RS 72,360/MO",
+            "meme_path": "assets/memes/paisa_hi_paisa.gif",
+            "meme_id": "paisa_hi_paisa",
+            "context_match_reason": "tag:happy(+2.5), emotion:celebrating(+4), kw:paisa(+2), kw:salary(+2)"
+          },
+          "mascot_mood": "none",
+          "sfx": "cash_ding"
+        },
+        {
+          "beat_id": "p1_b04",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "RA ELIGIBILITY",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "RA ke liye Ph.D. ya Masters with 60 percent, 3 saal experience aur SCI paper chahiye.",
+          "tts_devanagari": "आर ए के लिए पी एच डी या मास्टर्स विद साठ परसेंट, तीन साल एक्सपीरियंस और एस सी आई पेपर चाहिए।",
+          "caption_text": "RA KE LIYE PH.D. YA MASTERS WITH 60 PERCENT, 3 SAAL EXPERIENCE AUR SCI PAPER CHAHIYE.",
+          "visual_spec": {
+            "eyebrow": "> RESEARCH ASSOCIATE (67K + 8% HRA)",
+            "headline": "PH.D. / M.SC. + 3 YRS",
+            "subline": "60% MARKS + 1 SCI / NAAS-RATED PAPER",
+            "accent": "#FFE600"
+          },
+          "mascot_mood": "studying",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p1_b05",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "SRF VACANCIES",
+          "visual_type": "terminal_card",
+          "transition": "wipe_reveal",
+          "tts_text": "SRF Agri ke 3 aur SRF IT ka 1 post, salary 32,400 se 39,960 rupaye tak!",
+          "tts_devanagari": "एस आर एफ़ एग्री के तीन और एस आर एफ़ आई टी का एक पोस्ट, सैलरी बत्तीस हज़ार चार सौ से उनतालीस हज़ार नौ सौ साठ रुपये तक!",
+          "caption_text": "SRF AGRI KE 3 AUR SRF IT KA 1 POST, SALARY 32,400 SE 39,960 RUPAYE TAK!",
+          "visual_spec": {
+            "eyebrow": "> SRF AGRI (03) & SRF IT (01)",
+            "headline": "RS 32.4K TO 39.9K",
+            "subline": "NET/GATE: 37K+HRA | NON-NET: 30K+HRA",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "thinking",
+          "sfx": "typewriter"
+        },
+        {
+          "beat_id": "p1_b06",
+          "duration_hint_sec": 5.2,
+          "hud_tag": "AGRI ASSISTANT",
+          "visual_type": "url_asset",
+          "transition": "slide_left",
+          "tts_text": "Agri Assistant ke 4 post, B.Sc. Agri ya Diploma, 25,000 fix salary aur male 35 female 40 age limit.",
+          "tts_devanagari": "एग्री असिस्टेंट के चार पोस्ट, बी एस सी एग्री या डिप्लोमा, पच्चीस हज़ार फ़िक्स सैलरी और मेल पैंतीस फ़ीमेल चालीस एज लिमिट।",
+          "caption_text": "AGRI ASSISTANT KE 4 POST, B.SC. AGRI YA DIPLOMA, 25,000 FIX SALARY AUR MALE 35 FEMALE 40 AGE LIMIT.",
+          "visual_spec": {
+            "asset_path": "jobs/aau-recruitment-2026-walk-in-for-15-research-associate-srf-other-posts/url_assets/images/aau_official_notice_page3.png",
+            "caption": "AGRI ASST (04) | RS 25,000 FIXED | 6 JAN 2027"
+          },
+          "mascot_mood": "none",
+          "sfx": "whoosh"
+        },
+        {
+          "beat_id": "p1_b07",
+          "duration_hint_sec": 4.5,
+          "hud_tag": "SELECTION RULE",
+          "visual_type": "red_stamp",
+          "transition": "zoom_punch",
+          "tts_text": "Dhyan do! Bheed zyada hui toh written objective test hoga, aur TA DA nahi milega.",
+          "tts_devanagari": "ध्यान दो! भीड़ ज़्यादा हुई तो रिटन ऑब्जेक्टिव टेस्ट होगा, और टी ए डी ए नहीं मिलेगा।",
+          "caption_text": "DHYAN DO! BHEED ZYADA HUI TOH WRITTEN OBJECTIVE TEST HOGA, AUR TA DA NAHI MILEGA.",
+          "visual_spec": {
+            "stamp_text": "WRITTEN TEST RULE!",
+            "subline": "IF HIGH CROWD | NO TA / DA | CONTRACTUAL",
+            "accent": "#FF2E3B"
+          },
+          "mascot_mood": "alert",
+          "sfx": "stamp"
+        },
+        {
+          "beat_id": "p1_b08",
+          "duration_hint_sec": 4.5,
+          "hud_tag": "DOCUMENTS LIST",
+          "visual_type": "url_asset",
+          "transition": "slide_up",
+          "tts_text": "Cover letter, bio-data form, 1 photo aur saare originals zaroor le jaana!",
+          "tts_devanagari": "कवर लेटर, बायो डेटा फ़ॉर्म, एक फ़ोटो और सारे ओरिजिनल्स ज़रूर ले जाना!",
+          "caption_text": "COVER LETTER, BIO-DATA FORM, 1 PHOTO AUR SAARE ORIGINALS ZAROOR LE JAANA!",
+          "visual_spec": {
+            "asset_path": "jobs/aau-recruitment-2026-walk-in-for-15-research-associate-srf-other-posts/url_assets/images/aau_official_notice_page4.png",
+            "caption": "OFFICIAL BIO-DATA FORM (PAGE 4 PROFORMA)"
+          },
+          "mascot_mood": "none",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p1_b09",
+          "duration_hint_sec": 5.0,
+          "hud_tag": "VENUE & PDF",
+          "visual_type": "terminal_card",
+          "transition": "slide_left",
+          "tts_text": "Venue Yagyavalkya Hall, AAU Anand, 6 January subah 9 baje. PDF link comment blog mein hai!",
+          "tts_devanagari": "वेन्यू याज्ञवल्क्य हॉल, ए ए यू आनंद, छह जनवरी सुबह नौ बजे। पी डी एफ़ लिंक कॉमेंट ब्लॉग में है!",
+          "caption_text": "VENUE YAGYAVALKYA HALL, AAU ANAND, 6 JANUARY SUBAH 9 BAJE. PDF LINK COMMENT BLOG MEIN HAI!",
+          "visual_spec": {
+            "eyebrow": "> 6 JAN 2027 | 9:00 AM SHARP",
+            "headline": "WWW.AAU.IN",
+            "subline": "YAGYAVALKYA HALL, AAU ANAND | SAVE & SHARE!",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "celebrating",
+          "sfx": "cash_ding"
+        }
+      ]
+    }
+  ]
+}

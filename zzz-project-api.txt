@@ -1,0 +1,73 @@
+SARKARI BRIEF — ALL WORK WE CAN DO WITH THE 4 CONNECTED APIs
+================================================================
+
+1. YOUTUBE DATA API v3
+----------------------
+- Upload 9:16 Shorts and 16:9 videos automatically (title, desc, tags, category, hi language)
+- Schedule uploads for exact peak time (publishAt in UTC/IST) or save as private/unlisted drafts
+- Upload custom thumbnails for eligible videos/16:9 long-form
+- Post top-level comment (Blogger post URL) automatically on public videos (pinning still 1 click in Studio)
+- Flush queued Blogger-URL comments automatically once scheduled videos go live
+- Update live video titles, descriptions, tags, privacy, and categories (e.g., fix typos/wrong hashtags)
+- Create, update, and manage public playlists (Gujarat Govt Jobs, All-India Jobs, Walk-In, Call Letters & Results)
+- Auto-sort new and existing uploads into the right playlist(s) (playlistItems.insert)
+- Remove misplaced videos from playlists (playlistItems.delete)
+- Pull live channel stats (subs, total views, video count)
+- Pull live per-video stats (views, likes, comments, duration, publish time)
+- Read and reply to viewer comments / spot repeated questions (new video ideas)
+- Moderate spam comments (hold/delete)
+- Add/manage video captions/SRT tracks (force-ssl scope)
+- Sync/update channel metadata & playlists audit
+
+2. BLOGGER API v3
+-----------------
+- Create blog posts as DRAFT or LIVE directly from blogger_post.html
+- Append clean, deduplicated official notice images automatically after HTML content
+- Set SEO post title, labels/categories, and clean HTML formatting
+- Update/edit existing published job posts (fix dates, add corrigendum, add result/answer key links)
+- Add "[EXPIRED]" / "Last Date Over" banners to closed recruitment posts automatically
+- List, search, and audit all published/draft posts on sarkaribrief1.blogspot.com
+- Revert live posts to draft or delete outdated posts
+- Retrieve published Blogger post URLs automatically to pass into YouTube comments/descriptions
+- Manage static Blog pages (About Us, Disclaimer, Official Links, Privacy Policy)
+- Read/moderate Blogger comments
+
+3. YOUTUBE ANALYTICS API v2 (24-72 hr data lag)
+-----------------------------------------------
+- Track channel totals over any date range (views, watch minutes, avg view duration, avg view %, subs gained/lost)
+- Track per-video metrics (views, watch time, avg %, likes, comments, shares, subs gained)
+- Pull audience retention curves (pinpoint exact drop-off second, e.g., 5s-12s drop after hook)
+- Analyze traffic sources (SHORTS feed vs YT_SEARCH vs Browse vs External vs Channel page)
+- Extract real YouTube search terms bringing views (feed directly into next scripts/titles)
+- Compare voice/format performance (rohit vs liam, 1-reel summary vs 3-part series)
+- Break down viewers by geography/state, age, gender, and device type
+- Measure playback locations & subscriber vs non-subscriber views
+- Feed real retention + search insights into style_bible/ANALYTICS_REPORT.md automatically
+
+4. GOOGLE SEARCH CONSOLE API (read-only scope: webmasters.readonly)
+-------------------------------------------------------------------
+- Pull top Google Search queries sending clicks & impressions to sarkaribrief1.blogspot.com
+- Pull top-performing and under-performing blog pages (clicks, impressions, CTR %, avg rank)
+- Find high-impression / low-CTR posts (rewrite Blogger title/meta for quick traffic boost)
+- Find striking-distance keywords (rank #8-#20) to expand into new Shorts or FAQ sections
+- Check verified Search Console properties and permissions
+- Read sitemap status & indexing summary (list sitemaps / errors)
+- Inspect individual URL indexing status via URL Inspection API (check if new job post is indexed)
+- Spot declining/expired job posts losing Google impressions
+
+5. COMBINED MULTI-API WORKFLOWS (END-TO-END AUTOMATION)
+-------------------------------------------------------
+- One-command publish: Blogger LIVE (+ official images) -> YouTube Short upload -> auto-playlist sort -> Blogger URL comment
+- Auto-comment scheduler: queue Blogger URL while Short is scheduled -> auto-post comment after publishAt
+- Expired-job maintenance: check last_date -> add "[EXPIRED]" banner on Blogger + update YT description note
+- Feedback loop (Analytics + Search Console -> Script Agent): mine top YT/GSC queries -> prioritize next Shorts/How-to-Apply videos + tighten weak 5s-12s scripts
+- Content repurposing alert: spot high-performing Short -> flag for 16:9 deep-dive video + expanded Blogger guide
+- Title/SEO A/B cleanup: detect low-CTR GSC pages & wrong-hashtag YT videos -> update live via Blogger/YT APIs
+- Weekly automated report: regenerate style_bible/ANALYTICS_REPORT.md + analytics_insights.json with one command
+
+NOT COVERED BY CURRENT SCOPES / APIs
+------------------------------------
+- Pinning YouTube comments (manual 1 click in Studio — API limitation)
+- Instagram publishing/insights (intentionally excluded for now)
+- Submitting/deleting sitemaps in GSC (needs write scope `webmasters`, currently `webmasters.readonly`)
+- Uploading images to Blogger native CDN (we inline base64 or use Drive public URLs with --drive-images)

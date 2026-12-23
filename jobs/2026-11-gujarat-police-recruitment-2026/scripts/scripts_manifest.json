@@ -1,0 +1,507 @@
+{
+  "slug": "2026-11-gujarat-police-recruitment-2026",
+  "title": "Gujarat Police Recruitment 2026: 12,752 Lokrakshak & Technical Cadre Posts",
+  "status": "CLOSING_SOON",
+  "last_date": "2026-12-16",
+  "official_urls": {
+    "apply": "https://ojas.gujarat.gov.in",
+    "board": "https://gprb.gujarat.gov.in"
+  },
+  "missing_disclosures": [
+    "Exact height/chest category-wise PST table and Driver Mechanic trade test syllabus are in the detailed GPRB advertisement on gprb.gujarat.gov.in."
+  ],
+  "parts": [
+    {
+      "part_number": 1,
+      "title": "Gujarat Police 2026: 12,752 Posts, Rs 26,000 Salary & 16 Dec Last Date",
+      "thumbnail_badge": "PART 1 | VACANCY",
+      "thumbnail_headline": "12,752 GUJARAT POLICE",
+      "thumbnail_subline": "12TH PASS | RS 26,000 | 16 DEC",
+      "part_title": "Gujarat Police 2026: 12,752 Posts, Rs 26,000 Salary & 16 Dec Last Date",
+      "chapter_title": "Chapter 1: 12,752 Vacancies, Salary & 16 Dec Urgent Deadline",
+      "beats": [
+        {
+          "beat_id": "p1_b01",
+          "duration_hint_sec": 4.2,
+          "hud_tag": "12752 POSTS",
+          "visual_type": "terminal_card",
+          "transition": "zoom_punch",
+          "tts_text": "12th pass ke liye 12,752 Gujarat Police posts, kal raat last date!",
+          "caption_text": "12TH PASS KE LIYE 12,752 GUJARAT POLICE POSTS, KAL RAAT LAST DATE!",
+          "visual_spec": {
+            "eyebrow": "> URGENT GUJARAT POLICE 2026",
+            "headline": "12,752 POSTS OUT!",
+            "subline": "12TH PASS | KAL 16 DEC LAST DATE",
+            "accent": "#FFE600"
+          },
+          "mascot_mood": "shocked",
+          "sfx": "vine_boom"
+        },
+        {
+          "beat_id": "p1_b02",
+          "duration_hint_sec": 4.5,
+          "hud_tag": "OFFICIAL NOTICE",
+          "visual_type": "url_asset",
+          "transition": "slide_left",
+          "tts_text": "GPRB ne pehle 3,000 posts nikale, ab badhakar 12,752 kar diye!",
+          "caption_text": "GPRB NE PEHLE 3,000 POSTS NIKALE, AB BADHAKAR 12,752 KAR DIYE!",
+          "visual_spec": {
+            "asset_path": "jobs/2026-11-gujarat-police-recruitment-2026/url_assets/pdfs/gujarat-police-recruitment-2026-lokrakshak-head-constable-motor-supervisor.jpg",
+            "caption": "OFFICIAL GPRB ADVERTISEMENT (GPRB/202627/1-3)"
+          },
+          "mascot_mood": "none",
+          "sfx": "whoosh"
+        },
+        {
+          "beat_id": "p1_b03",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "CADRE BREAKUP",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "UPC 8,233, APC 1,132, SRPF 3,107 aur Technical 280 seats!",
+          "caption_text": "UPC 8,233, APC 1,132, SRPF 3,107 AUR TECHNICAL 280 SEATS!",
+          "visual_spec": {
+            "eyebrow": "> LOKRAKSHAK + TECHNICAL",
+            "headline": "12,472 + 280 SEATS",
+            "subline": "UPC 8,233 | SRPF 3,107 | APC 1,132 | TECH 280",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "studying",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p1_b04",
+          "duration_hint_sec": 4.2,
+          "hud_tag": "SALARY",
+          "visual_type": "meme_cut",
+          "transition": "flash_cut",
+          "tts_text": "Pehle 5 saal fixed 26,000 rupaye, phir regular government pay scale!",
+          "caption_text": "PEHLE 5 SAAL FIXED 26,000 RUPAYE, PHIR REGULAR GOVERNMENT PAY SCALE!",
+          "visual_spec": {
+            "emotion": "celebrating",
+            "meme_context": "salary 26000 money paisa government job pay scale promotion",
+            "meme_query": "paisa hi paisa money happy",
+            "headline": "RS 26,000/MO -> REGULAR PAY",
+            "meme_path": "assets/memes/paisa_hi_paisa.gif",
+            "meme_id": "paisa_hi_paisa",
+            "context_match_reason": "tag:happy(+2.5), emotion:celebrating(+4), kw:paisa(+2), kw:salary(+2), phrase:pay scale(+3.5)"
+          },
+          "mascot_mood": "none",
+          "sfx": "cash_ding"
+        },
+        {
+          "beat_id": "p1_b05",
+          "duration_hint_sec": 4.5,
+          "hud_tag": "ZERO FEE RELIEF",
+          "visual_type": "terminal_card",
+          "transition": "wipe_reveal",
+          "tts_text": "General ko 100 rupaye fee; SC, ST, SEBC, EWS ko bilkul zero!",
+          "caption_text": "GENERAL KO 100 RUPAYE FEE; SC, ST, SEBC, EWS KO BILKUL ZERO!",
+          "visual_spec": {
+            "eyebrow": "> APPLICATION FEE",
+            "headline": "RS 100 VS ZERO FEE",
+            "subline": "SC / ST / SEBC / EWS / EX-SERVICEMEN: FREE",
+            "accent": "#22A7F0"
+          },
+          "mascot_mood": "celebrating",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p1_b06",
+          "duration_hint_sec": 4.2,
+          "hud_tag": "OJAS PORTAL",
+          "visual_type": "url_asset",
+          "transition": "cross_dissolve",
+          "tts_text": "Form sirf OJAS portal par online bharna hai, offline bilkul nahi!",
+          "caption_text": "FORM SIRF OJAS PORTAL PAR ONLINE BHARNA HAI, OFFLINE BILKUL NAHI!",
+          "visual_spec": {
+            "asset_path": "jobs/2026-11-gujarat-police-recruitment-2026/url_assets/pdfs/gujarat-police-recruitment-2026-lokrakshak-head-constable-motor-supervisor.jpg",
+            "caption": "APPLY ONLY AT OJAS.GUJARAT.GOV.IN"
+          },
+          "mascot_mood": "none",
+          "sfx": "whoosh"
+        },
+        {
+          "beat_id": "p1_b07",
+          "duration_hint_sec": 4.0,
+          "hud_tag": "24 HR EDIT",
+          "visual_type": "red_stamp",
+          "transition": "zoom_punch",
+          "tts_text": "Ek hi confirm form chalega, galti sudharne sirf 24 ghante milenge!",
+          "caption_text": "EK HI CONFIRM FORM CHALEGA, GALTI SUDHARNE SIRF 24 GHANTE MILENGE!",
+          "visual_spec": {
+            "stamp_text": "24-HR EDIT ONLY!",
+            "subline": "1 CONFIRM FORM PER CANDIDATE",
+            "accent": "#FF2E3B"
+          },
+          "mascot_mood": "alert",
+          "sfx": "stamp"
+        },
+        {
+          "beat_id": "p1_b08",
+          "duration_hint_sec": 4.2,
+          "hud_tag": "DEADLINE ALERT",
+          "visual_type": "meme_cut",
+          "transition": "slide_left",
+          "tts_text": "Last date 16 December raat 11:59 PM — abhi apply kar do!",
+          "caption_text": "LAST DATE 16 DECEMBER RAAT 11:59 PM — ABHI APPLY KAR DO!",
+          "visual_spec": {
+            "emotion": "urgent",
+            "meme_context": "running fast deadline rush hurry 16 december last date",
+            "meme_query": "mr bean running hurry deadline",
+            "headline": "DEADLINE: 16 DEC 11:59 PM!",
+            "meme_path": "assets/memes/mr_bean_running.gif",
+            "meme_id": "mr_bean_running",
+            "context_match_reason": "emotion:urgent(+4), kw:running(+2), kw:deadline(+2), kw:hurry(+2)"
+          },
+          "mascot_mood": "none",
+          "sfx": "alert_beep"
+        },
+        {
+          "beat_id": "p1_b09",
+          "duration_hint_sec": 4.0,
+          "hud_tag": "WATCH PART 2",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "Part 2 mein 18 se 33 age limit, ITI aur 5 km running dekho!",
+          "caption_text": "PART 2 MEIN 18 SE 33 AGE LIMIT, ITI AUR 5 KM RUNNING DEKHO!",
+          "visual_spec": {
+            "eyebrow": "> NEXT REEL: PART 2",
+            "headline": "WATCH PART 2 NOW",
+            "subline": "AGE 18-33 | ITI RULE | APPLY STEPS",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "celebrating",
+          "sfx": "cash_ding"
+        }
+      ]
+    },
+    {
+      "part_number": 2,
+      "title": "Gujarat Police 2026 Eligibility: 12th Pass, 18-33 Age, ITI & OJAS Rules",
+      "thumbnail_badge": "PART 2 | ELIGIBILITY",
+      "thumbnail_headline": "12TH PASS POLICE 26,000",
+      "thumbnail_subline": "AGE 18-33 | ITI | 16 DEC LAST",
+      "part_title": "Gujarat Police 2026 Eligibility: 12th Pass, 18-33 Age, ITI & OJAS Rules",
+      "chapter_title": "Chapter 2: 12th Pass, ITI Trade, Age 18-33 & OJAS Steps",
+      "beats": [
+        {
+          "beat_id": "p2_b01",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "12TH PASS JOB",
+          "visual_type": "terminal_card",
+          "transition": "zoom_punch",
+          "tts_text": "12th pass se Gujarat Police 26,000 salary job, par age aur ITI rule samjho!",
+          "caption_text": "12TH PASS SE GUJARAT POLICE 26,000 SALARY JOB, PAR AGE AUR ITI RULE SAMJHO!",
+          "visual_spec": {
+            "eyebrow": "> 12,752 POSTS | 16 DEC LAST DATE",
+            "headline": "12TH PASS = RS 26,000!",
+            "subline": "CHECK AGE & ELIGIBILITY BEFORE APPLYING",
+            "accent": "#FFE600"
+          },
+          "mascot_mood": "shocked",
+          "sfx": "vine_boom"
+        },
+        {
+          "beat_id": "p2_b02",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "LOKRAKSHAK",
+          "visual_type": "url_asset",
+          "transition": "slide_left",
+          "tts_text": "UPC, APC aur SRPF Lokrakshak ke liye sirf 12th pass chahiye!",
+          "caption_text": "UPC, APC AUR SRPF LOKRAKSHAK KE LIYE SIRF 12TH PASS CHAHIYE!",
+          "visual_spec": {
+            "asset_path": "jobs/2026-11-gujarat-police-recruitment-2026/url_assets/pdfs/gujarat-police-recruitment-2026-lokrakshak-head-constable-motor-supervisor.jpg",
+            "caption": "12,472 LOKRAKSHAK POSTS: 12TH PASS ONLY"
+          },
+          "mascot_mood": "none",
+          "sfx": "whoosh"
+        },
+        {
+          "beat_id": "p2_b03",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "TECHNICAL 280",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "Driver Mechanic aur MT Supervisor ke liye 12th plus ITI Motor Mechanic zaroori!",
+          "caption_text": "DRIVER MECHANIC AUR MT SUPERVISOR KE LIYE 12TH PLUS ITI MOTOR MECHANIC ZAROORI!",
+          "visual_spec": {
+            "eyebrow": "> 280 TECHNICAL CADRE POSTS",
+            "headline": "12TH + ITI MECHANIC",
+            "subline": "1 YR ITI APPRENTICESHIP OR 3 YR NATS",
+            "accent": "#22A7F0"
+          },
+          "mascot_mood": "studying",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p2_b04",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "AGE LIMIT",
+          "visual_type": "terminal_card",
+          "transition": "wipe_reveal",
+          "tts_text": "Age limit 18 se 33 saal hai, 16 December tak count hogi!",
+          "caption_text": "AGE LIMIT 18 SE 33 SAAL HAI, 16 DECEMBER TAK COUNT HOGI!",
+          "visual_spec": {
+            "eyebrow": "> AGE CRITERIA",
+            "headline": "18 TO 33 YEARS",
+            "subline": "CUTOFF DATE: 16 DECEMBER 2026",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "thinking",
+          "sfx": "typewriter"
+        },
+        {
+          "beat_id": "p2_b05",
+          "duration_hint_sec": 4.6,
+          "hud_tag": "RELAXATION",
+          "visual_type": "meme_cut",
+          "transition": "flash_cut",
+          "tts_text": "Reserved male aur general female ko 5 saal, reserved female ko 10 saal chhoot!",
+          "caption_text": "RESERVED MALE AUR GENERAL FEMALE KO 5 SAAL, RESERVED FEMALE KO 10 SAAL CHHOOT!",
+          "visual_spec": {
+            "emotion": "celebrating",
+            "meme_context": "good news age relaxation 5 years 10 years discount relief",
+            "meme_query": "jethalal happy dance celebration",
+            "headline": "+5 YRS | +10 YRS RELAXATION!",
+            "meme_path": "assets/memes/jethalal_happy_dance.gif",
+            "meme_id": "jethalal_happy_dance",
+            "context_match_reason": "emotion:celebrating(+4), tag:happy(+2.5), kw:jethalal(+2), kw:happy(+2), kw:dance(+2), phrase:good news(+3.5)"
+          },
+          "mascot_mood": "none",
+          "sfx": "cash_ding"
+        },
+        {
+          "beat_id": "p2_b06",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "SEPARATE FORMS",
+          "visual_type": "terminal_card",
+          "transition": "slide_left",
+          "tts_text": "Lokrakshak, Driver Mechanic aur MT Supervisor teeno ke alag form bharne honge!",
+          "caption_text": "LOKRAKSHAK, DRIVER MECHANIC AUR MT SUPERVISOR TEENO KE ALAG FORM BHARNE HONGE!",
+          "visual_spec": {
+            "eyebrow": "> MULTIPLE CADRES",
+            "headline": "SEPARATE FORMS",
+            "subline": "APPLY SEPARATELY FOR EACH CADRE ON OJAS",
+            "accent": "#FFE600"
+          },
+          "mascot_mood": "alert",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p2_b07",
+          "duration_hint_sec": 4.2,
+          "hud_tag": "FEE WINDOW",
+          "visual_type": "url_asset",
+          "transition": "cross_dissolve",
+          "tts_text": "Form 16 December raat 11:59 tak, fee payment 19 December tak chalegi!",
+          "caption_text": "FORM 16 DECEMBER RAAT 11:59 TAK, FEE PAYMENT 19 DECEMBER TAK CHALEGI!",
+          "visual_spec": {
+            "asset_path": "jobs/2026-11-gujarat-police-recruitment-2026/url_assets/pdfs/gujarat-police-recruitment-2026-lokrakshak-head-constable-motor-supervisor.jpg",
+            "caption": "FORM: 16 DEC | FEE PAYMENT: 19 DEC"
+          },
+          "mascot_mood": "none",
+          "sfx": "alert_beep"
+        },
+        {
+          "beat_id": "p2_b08",
+          "duration_hint_sec": 4.0,
+          "hud_tag": "CONFIRM PRINT",
+          "visual_type": "red_stamp",
+          "transition": "zoom_punch",
+          "tts_text": "Submit ke baad CONFIRM karke print zaroor nikaalna, bina confirm form invalid!",
+          "caption_text": "SUBMIT KE BAAD CONFIRM KARKE PRINT ZAROOR NIKAALNA, BINA CONFIRM FORM INVALID!",
+          "visual_spec": {
+            "stamp_text": "MUST CONFIRM + PRINT!",
+            "subline": "UNCONFIRMED FORM = REJECTED",
+            "accent": "#FF2E3B"
+          },
+          "mascot_mood": "alert",
+          "sfx": "stamp"
+        },
+        {
+          "beat_id": "p2_b09",
+          "duration_hint_sec": 4.2,
+          "hud_tag": "WATCH PART 3",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "Part 3 mein 5 km running, 200 marks paper aur 40 percent rule dekho!",
+          "caption_text": "PART 3 MEIN 5 KM RUNNING, 200 MARKS PAPER AUR 40 PERCENT RULE DEKHO!",
+          "visual_spec": {
+            "eyebrow": "> NEXT REEL: PART 3",
+            "headline": "WATCH PART 3 NOW",
+            "subline": "5 KM RUN | 200 MARKS | -0.25 PENALTY",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "celebrating",
+          "sfx": "cash_ding"
+        }
+      ]
+    },
+    {
+      "part_number": 3,
+      "title": "Gujarat Police 2026 Selection: 5km Running, 200 Marks Pattern & 40% Rule",
+      "thumbnail_badge": "PART 3 | PATTERN",
+      "thumbnail_headline": "5KM RUN + 200 MARKS",
+      "thumbnail_subline": "12TH PASS | RS 26,000 | -0.25",
+      "part_title": "Gujarat Police 2026 Selection: 5km Running, 200 Marks Pattern & 40% Rule",
+      "chapter_title": "Chapter 3: PET Running, 200-Mark Written Exam & -0.25 Rule",
+      "beats": [
+        {
+          "beat_id": "p3_b01",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "12TH PASS POLICE",
+          "visual_type": "terminal_card",
+          "transition": "zoom_punch",
+          "tts_text": "12th pass 12,752 Gujarat Police selection mein sirf 2 stages pass karne hain!",
+          "caption_text": "12TH PASS 12,752 GUJARAT POLICE SELECTION MEIN SIRF 2 STAGES PASS KARNE HAIN!",
+          "visual_spec": {
+            "eyebrow": "> 12,752 POSTS | RS 26,000/MO",
+            "headline": "2 STAGES TO SELECTION",
+            "subline": "1. PET/PST RUNNING  ->  2. 200-MARK MCQ",
+            "accent": "#FFE600"
+          },
+          "mascot_mood": "shocked",
+          "sfx": "vine_boom"
+        },
+        {
+          "beat_id": "p3_b02",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "STAGE 1: PET",
+          "visual_type": "meme_cut",
+          "transition": "slide_left",
+          "tts_text": "Stage 1 physical qualifying hai: boys 5 km 25 minute mein daudenge!",
+          "caption_text": "STAGE 1 PHYSICAL QUALIFYING HAI: BOYS 5 KM 25 MINUTE MEIN DAUDENGE!",
+          "visual_spec": {
+            "emotion": "urgent",
+            "meme_context": "running fast 5km race physical test marathon sprint",
+            "meme_query": "mr bean running fast",
+            "headline": "BOYS: 5,000M IN 25 MIN",
+            "meme_path": "assets/memes/mr_bean_running.gif",
+            "meme_id": "mr_bean_running",
+            "context_match_reason": "emotion:urgent(+4), kw:running(+2)"
+          },
+          "mascot_mood": "none",
+          "sfx": "whoosh"
+        },
+        {
+          "beat_id": "p3_b03",
+          "duration_hint_sec": 4.2,
+          "hud_tag": "FEMALE + EX",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "Girls 1,600 meter 9.5 minute mein, Ex-Servicemen 2,400 meter 12.5 minute mein!",
+          "caption_text": "GIRLS 1,600 METER 9.5 MINUTE MEIN, EX-SERVICEMEN 2,400 METER 12.5 MINUTE MEIN!",
+          "visual_spec": {
+            "eyebrow": "> PET QUALIFYING TIMINGS",
+            "headline": "1,600M (9.5M) | 2,400M",
+            "subline": "CLEAR PET/PST TO ENTER WRITTEN EXAM",
+            "accent": "#39FF14"
+          },
+          "mascot_mood": "studying",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p3_b04",
+          "duration_hint_sec": 4.4,
+          "hud_tag": "200 MARKS",
+          "visual_type": "url_asset",
+          "transition": "wipe_reveal",
+          "tts_text": "Stage 2 written exam 200 MCQs, 200 marks aur 3 ghante ka hoga!",
+          "caption_text": "STAGE 2 WRITTEN EXAM 200 MCQS, 200 MARKS AUR 3 GHANTE KA HOGA!",
+          "visual_spec": {
+            "asset_path": "jobs/2026-11-gujarat-police-recruitment-2026/url_assets/pdfs/gujarat-police-recruitment-2026-lokrakshak-head-constable-motor-supervisor.jpg",
+            "caption": "200 QUESTIONS | 200 MARKS | 3 HOURS"
+          },
+          "mascot_mood": "none",
+          "sfx": "typewriter"
+        },
+        {
+          "beat_id": "p3_b05",
+          "duration_hint_sec": 4.6,
+          "hud_tag": "PART A (80)",
+          "visual_type": "terminal_card",
+          "transition": "slide_left",
+          "tts_text": "Part A 80 marks: Reasoning 30, Quantitative Aptitude 30 aur Gujarati 20!",
+          "caption_text": "PART A 80 MARKS: REASONING 30, QUANTITATIVE APTITUDE 30 AUR GUJARATI 20!",
+          "visual_spec": {
+            "eyebrow": "> PAPER PART-A (80 MARKS)",
+            "headline": "REASONING + MATHS + GUJ",
+            "subline": "30 + 30 + 20 = 80 MARKS",
+            "accent": "#22A7F0"
+          },
+          "mascot_mood": "studying",
+          "sfx": "pop"
+        },
+        {
+          "beat_id": "p3_b06",
+          "duration_hint_sec": 4.8,
+          "hud_tag": "PART B (120)",
+          "visual_type": "terminal_card",
+          "transition": "slide_up",
+          "tts_text": "Part B 120 marks: Constitution 30, Current aur Science 40, History Geography 50!",
+          "caption_text": "PART B 120 MARKS: CONSTITUTION 30, CURRENT AUR SCIENCE 40, HISTORY GEOGRAPHY 50!",
+          "visual_spec": {
+            "eyebrow": "> PAPER PART-B (120 MARKS)",
+            "headline": "GK + CONSTITUTION + GEO",
+            "subline": "30 + 40 + 50 = 120 MARKS",
+            "accent": "#FFE600"
+          },
+          "mascot_mood": "thinking",
+          "sfx": "typewriter"
+        },
+        {
+          "beat_id": "p3_b07",
+          "duration_hint_sec": 4.2,
+          "hud_tag": "40% RULE!",
+          "visual_type": "red_stamp",
+          "transition": "zoom_punch",
+          "tts_text": "Part A aur Part B dono mein alag se 40 percent laana zaroori hai!",
+          "caption_text": "PART A AUR PART B DONO MEIN ALAG SE 40 PERCENT LAANA ZAROORI HAI!",
+          "visual_spec": {
+            "stamp_text": "40% IN BOTH PARTS!",
+            "subline": "FAIL IN ONE PART = DISQUALIFIED",
+            "accent": "#FF2E3B"
+          },
+          "mascot_mood": "alert",
+          "sfx": "stamp"
+        },
+        {
+          "beat_id": "p3_b08",
+          "duration_hint_sec": 4.2,
+          "hud_tag": "-0.25 PENALTY",
+          "visual_type": "meme_cut",
+          "transition": "flash_cut",
+          "tts_text": "Wrong answer par 0.25 negative marking hai, blank ke liye E bharo!",
+          "caption_text": "WRONG ANSWER PAR 0.25 NEGATIVE MARKING HAI, BLANK KE LIYE E BHARO!",
+          "visual_spec": {
+            "emotion": "confused",
+            "meme_context": "negative marking 0.25 calculation confusion mistake warning",
+            "meme_query": "confused calculation math",
+            "headline": "-0.25 NEGATIVE | USE OPTION E!",
+            "meme_path": "assets/memes/confused_math.gif",
+            "meme_id": "confused_math",
+            "context_match_reason": "emotion:confused(+4), kw:confused(+2), kw:math(+2)"
+          },
+          "mascot_mood": "none",
+          "sfx": "alert_beep"
+        },
+        {
+          "beat_id": "p3_b09",
+          "duration_hint_sec": 4.2,
+          "hud_tag": "APPLY NOW",
+          "visual_type": "url_asset",
+          "transition": "cross_dissolve",
+          "tts_text": "16 December se pehle OJAS par apply karo! Save aur share karo!",
+          "caption_text": "16 DECEMBER SE PEHLE OJAS PAR APPLY KARO! SAVE AUR SHARE KARO!",
+          "visual_spec": {
+            "asset_path": "jobs/2026-11-gujarat-police-recruitment-2026/url_assets/pdfs/gujarat-police-recruitment-2026-lokrakshak-head-constable-motor-supervisor.jpg",
+            "caption": "APPLY AT OJAS.GUJARAT.GOV.IN BEFORE 16 DEC"
+          },
+          "mascot_mood": "celebrating",
+          "sfx": "cash_ding"
+        }
+      ]
+    }
+  ]
+}

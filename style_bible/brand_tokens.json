@@ -1,0 +1,152 @@
+{
+  "version": "1.0.0",
+  "channel": {
+    "brand_name": "Sarkari Brief",
+    "brand_logo_badge": "assets/brand/sarkari_brief_badge.png",
+    "brand_logo_orig": "assets/brand/sarkari_brief_logo_orig.jpg",
+    "niche": "Gujarat & India Government Jobs, Call Letters, Results & Exam Guides",
+    "language": "Hinglish (Romanized Hindi + English, crisp conversational Gujarat/India aspirant tone)",
+    "no_paid_apis": true,
+    "local_only_rendering": true,
+    "faceless_mode": "ai_edited_motion_memes_not_avatar"
+  },
+  "formats": {
+    "shorts_reels": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "aspect": "9:16",
+      "target_duration_sec": [35, 58],
+      "max_duration_sec": 59,
+      "safe_zone": {
+        "top_px": 140,
+        "bottom_ui_deadzone_start_px": 1580,
+        "left_px": 60,
+        "right_px": 140,
+        "hud_y": 150,
+        "center_stage_box": { "x": 60, "y": 320, "w": 960, "h": 980 },
+        "caption_box": { "x": 70, "y": 1350, "w": 940, "h": 190 }
+      }
+    },
+    "long_form_future": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "aspect": "16:9",
+      "safe_zone": {
+        "top_px": 50,
+        "bottom_px": 160,
+        "hud_xy": [60, 48],
+        "tag_xy": [1860, 48],
+        "center_stage_box": { "x": 360, "y": 140, "w": 1200, "h": 720 },
+        "caption_box": { "x": 200, "y": 900, "w": 1520, "h": 130 }
+      }
+    }
+  },
+  "palette": {
+    "canvas_bg": "#0D090A",
+    "grid_line": "#3D0E12",
+    "grid_size_px": 54,
+    "card_surface": "#141013",
+    "card_border": "#2B1B1E",
+    "terminal_green": "#39FF14",
+    "impact_yellow": "#FFE600",
+    "metric_blue": "#22A7F0",
+    "stamp_red": "#FF2E3B",
+    "accent_pink": "#FF4D8D",
+    "caption_white": "#FFFFFF",
+    "caption_stroke": "#000000",
+    "muted_text": "#B8B8C2"
+  },
+  "typography": {
+    "caption_font_candidates": ["Impact", "Anton", "Oswald Bold", "Arial Black"],
+    "caption_size_9x16": 76,
+    "caption_size_16x9": 58,
+    "caption_stroke_px": 6,
+    "caption_words_per_chunk": [2, 5],
+    "hud_font_candidates": ["Press Start 2P", "VT323", "Consolas Bold", "Courier New Bold"],
+    "card_headline_font_candidates": ["Montserrat ExtraBold", "Poppins Bold", "Arial Black"]
+  },
+  "pacing_and_rhythm": {
+    "cut_interval_sec": [1.2, 2.6],
+    "hook_window_sec": 3.0,
+    "meme_cut_duration_sec": [1.3, 2.5],
+    "stat_card_duration_sec": [1.8, 3.2],
+    "url_asset_highlight_sec": [2.0, 4.0],
+    "speech_wpm_target": [145, 170]
+  },
+  "audio": {
+    "tts_engines_allowed": ["indic-parler-tts", "edge-tts", "kokoro-tts", "sherpa-onnx-tts", "piper-tts"],
+    "indic_parler": {
+      "repo": "ai4bharat/indic-parler-tts",
+      "dtype": "float16",
+      "device": "cuda:0",
+      "voices": {
+        "rohit": "Rohit speaks in a crisp, energetic, clear Hindi narration style at a slightly fast pace in a studio environment with very clear audio and no background noise."
+      },
+      "default_voice": "rohit"
+    },
+    "preferred_hinglish_voices": {
+      "male_default": "rohit",
+      "edge_male_fallback": "en-IN-PrabhatNeural",
+      "gujarati_pronunciation_helper": "gu-IN-NiranjanNeural",
+      "elevenlabs_liam": {
+        "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+        "model_id": "eleven_v4",
+        "language_code": "hi",
+        "voice_settings": {
+          "stability": 0.45,
+          "similarity_boost": 0.80,
+          "style": 0.35,
+          "speed": 1.08,
+          "use_speaker_boost": true
+        }
+      },
+      "fish_narration": {
+        "name": "Narration (Prakash yadav)",
+        "reference_id": "0de8162a9e384545a0106046b57488a7",
+        "model_default": "s3-pro-free",
+        "model_commercial": "s3-pro",
+        "input_mode": "raw_romanized_hinglish",
+        "env_key": "FISH_API_KEY"
+      }
+    },
+    "edge_tts_rate": "+14%",
+    "target_integrated_lufs": -14.0,
+    "true_peak_dbtp": -1.5,
+    "bgm_base_volume": 0.085,
+    "bgm_ducked_db": -27.0,
+    "bgm_sidechain_duck": true,
+    "bgm_fade_in_s": 0.6,
+    "bgm_fade_out_s": 1.5,
+    "bgm_prefer_no_youtube_cid": true,
+    "sfx_peak_db": -3.0,
+    "sfx_volume": 0.30
+  },
+  "captions": {
+    "verbatim_speech_match": true,
+    "karaoke_highlight": true,
+    "active_word_color": "#FFE600",
+    "base_word_color": "#FFFFFF",
+    "max_words_per_chunk": 4
+  },
+  "transitions": {
+    "enabled": true,
+    "duration_sec": 0.233,
+    "styles": ["slide_left", "zoom_punch", "slide_up", "wipe_reveal", "flash_cut", "cross_dissolve"]
+  },
+  "countdown_hud": {
+    "real_time_per_second": true,
+    "show_progress_bar": true
+  },
+  "thumbnail_policy": {
+    "no_ai_plastic_look": true,
+    "no_marugujarat_branding": true,
+    "default_orientation": "vertical_9x16",
+    "style": "Clean high-contrast editorial / official portal proof + bold typography + dept badge",
+    "instagram_reel_cover_size": [1080, 1920],
+    "instagram_grid_safe_center_1x1": [1080, 1080],
+    "youtube_longform_only_size": [1280, 720],
+    "reference_folder": "thumbnail/"
+  }
+}
